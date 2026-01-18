@@ -1,0 +1,1572 @@
+{
+  "cs_dl_t1": [
+  { "q": "Binary number system is based on which radix?", "options": ["2", "8", "10", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which gate gives output 1 only when all inputs are 1?", "options": ["OR", "AND", "XOR", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which gate produces output 1 when inputs are different?", "options": ["AND", "OR", "XOR", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which gate is known as universal gate?", "options": ["AND", "OR", "NAND", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which gate is also a universal gate?", "options": ["NOR", "XOR", "AND", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which number system uses digits 0 to 7?", "options": ["Binary", "Octal", "Decimal", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Hexadecimal number system base is?", "options": ["2", "8", "10", "16", "None of the above"], "answer": 3 },
+  { "q": "1’s complement of binary 1010 is?", "options": ["0101", "1010", "0011", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "2’s complement of binary 1010 is?", "options": ["0110", "0101", "1010", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which gate gives output 0 only when all inputs are 1?", "options": ["NAND", "NOR", "XOR", "More than one of the above", "None of the above"], "answer": 0 },
+
+  { "q": "Which gate gives output 1 only when all inputs are 0?", "options": ["NOR", "NAND", "XOR", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which code is self-complementing?", "options": ["BCD", "Gray", "Excess-3", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which code changes only one bit between successive values?", "options": ["BCD", "Gray", "Binary", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Boolean algebra was introduced by?", "options": ["Charles Babbage", "George Boole", "John Von Neumann", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which law states A + A = A?", "options": ["Idempotent law", "Identity law", "Complement law", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which law states A + A’ = 1?", "options": ["Idempotent law", "Complement law", "Identity law", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which law states A · 1 = A?", "options": ["Identity law", "Null law", "Complement law", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which gate is called inverter?", "options": ["AND", "OR", "NOT", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "How many bits are required to represent decimal number 15 in binary?", "options": ["3", "4", "5", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which gate output is opposite of AND gate?", "options": ["OR", "NOR", "NAND", "More than one of the above", "None of the above"], "answer": 2 },
+
+  { "q": "Which gate output is opposite of OR gate?", "options": ["AND", "NAND", "NOR", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "K-map is used for?", "options": ["Number conversion", "Logic simplification", "Data storage", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Maximum groups in K-map are made in powers of?", "options": ["2", "3", "4", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "How many cells are there in 3-variable K-map?", "options": ["4", "6", "8", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "How many cells are there in 4-variable K-map?", "options": ["8", "12", "16", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which flip-flop has no invalid state?", "options": ["SR", "JK", "D", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Race around condition occurs in which flip-flop?", "options": ["SR", "JK", "D", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which flip-flop is called delay flip-flop?", "options": ["JK", "T", "D", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "T flip-flop toggles when T equals?", "options": ["0", "1", "X", "More than one of the above", "None of the above"], "answer": 1 },
+
+  { "q": "Which circuit stores binary information?", "options": ["Combinational circuit", "Sequential circuit", "Adder", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which memory is volatile?", "options": ["ROM", "Flash", "RAM", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which circuit has no memory?", "options": ["Sequential", "Latch", "Combinational", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which adder adds three bits?", "options": ["Half adder", "Full adder", "Parallel adder", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Half adder has how many inputs?", "options": ["1", "2", "3", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which register shifts data left or right?", "options": ["PIPO", "SISO", "Shift register", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Multiplexer is also known as?", "options": ["Data selector", "Encoder", "Decoder", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Demultiplexer is also known as?", "options": ["Data distributor", "Encoder", "Adder", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "Which device converts information into binary form?", "options": ["Encoder", "Decoder", "Flip-flop", "More than one of the above", "None of the above"], "answer": 0 },
+
+  { "q": "Which device converts binary to decimal?", "options": ["Encoder", "Decoder", "Multiplexer", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "PLA stands for?", "options": ["Programmable Logic Array", "Primary Logic Array", "Parallel Logic Array", "More than one of the above", "None of the above"], "answer": 0 },
+  { "q": "ROM is an example of?", "options": ["Sequential circuit", "Combinational circuit", "Flip-flop", "More than one of the above", "None of the above"], "answer": 1 },
+  { "q": "Which memory is non-volatile?", "options": ["RAM", "Cache", "ROM", "More than one of the above", "None of the above"], "answer": 2 },
+  { "q": "Which number system is used internally by computers?", "options": ["Decimal", "Octal", "Binary", "More than one of the above", "None of the above"], "answer": 2 }
+]
+,
+
+  "cs_dl_t2": [
+    {
+      "q": "Which gate is known as universal gate?",
+      "options": [
+        "AND",
+        "OR",
+        "NAND",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_coa_t1": [
+    {
+      "q": "Which component performs arithmetic operations in a computer?",
+      "options": [
+        "Control Unit",
+        "ALU",
+        "Register",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 1
+    }
+  ],
+
+  "cs_coa_t2": [
+    {
+      "q": "Which memory is fastest?",
+      "options": [
+        "RAM",
+        "Cache",
+        "Hard Disk",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 1
+    }
+  ],
+
+  "cs_os_t1": [
+    {
+      "q": "Which OS executes jobs in batches?",
+      "options": [
+        "Time Sharing OS",
+        "Batch OS",
+        "Real Time OS",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 1
+    }
+  ],
+
+  "cs_os_t2": [
+    {
+      "q": "Deadlock occurs due to which condition?",
+      "options": [
+        "Mutual exclusion",
+        "Circular wait",
+        "Hold and wait",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 3
+    }
+  ],
+
+  "cs_dbms_t1": [
+{"q":"What is the main objective of DBMS?","options":["Data redundancy reduction","Fast computation","Program execution","More than one of the above","None of the above"],"answer":0},
+{"q":"Which level of DBMS architecture describes physical storage?","options":["External","Conceptual","Internal","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data model is based on tables?","options":["Hierarchical","Network","Relational","More than one of the above","None of the above"],"answer":2},
+{"q":"Which DBMS component manages disk space?","options":["Query processor","Transaction manager","Storage manager","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data independence hides changes in physical structure?","options":["Logical","Physical","View","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which user is responsible for database design?","options":["End user","DBA","Application programmer","More than one of the above","None of the above"],"answer":1},
+{"q":"Which model supports many-to-many relationship directly?","options":["Hierarchical","Network","Relational","More than one of the above","None of the above"],"answer":1},
+{"q":"Which language defines database schema?","options":["DML","DDL","DCL","More than one of the above","None of the above"],"answer":1},
+{"q":"Which DBMS feature allows multi-user access?","options":["Security","Concurrency control","Normalization","More than one of the above","None of the above"],"answer":1},
+{"q":"Which abstraction level shows only required data to user?","options":["Physical","Logical","View","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which file organization provides fastest access?","options":["Heap","Sequential","Indexed","More than one of the above","None of the above"],"answer":2},
+{"q":"Which DBMS model uses pointers to represent relationships?","options":["Relational","Network","Hierarchical","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operation selects rows from relation?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which DBMS objective ensures authorized access?","options":["Concurrency","Security","Recovery","More than one of the above","None of the above"],"answer":1},
+{"q":"Which DBMS software is commercial?","options":["MySQL","Oracle","PostgreSQL","More than one of the above","None of the above"],"answer":3},
+
+{"q":"Which layer provides overall logical structure?","options":["Internal","Conceptual","External","More than one of the above","None of the above"],"answer":1},
+{"q":"Which DBMS component parses SQL queries?","options":["Storage manager","Query processor","Scheduler","More than one of the above","None of the above"],"answer":1},
+{"q":"Which model is most widely used today?","options":["Hierarchical","Network","Relational","More than one of the above","None of the above"],"answer":2},
+{"q":"Which DBMS feature ensures atomicity?","options":["Recovery","Concurrency","Transaction management","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operation combines relations?","options":["Union","Join","Intersection","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which DBMS function maintains consistency?","options":["Transaction","Security","Indexing","More than one of the above","None of the above"],"answer":0},
+{"q":"Which schema describes user views?","options":["Internal","Conceptual","External","More than one of the above","None of the above"],"answer":2},
+{"q":"Which DBMS supports distributed data?","options":["Centralized","Distributed","Standalone","More than one of the above","None of the above"],"answer":1},
+{"q":"Which concept separates data from programs?","options":["Data abstraction","Data independence","Data redundancy","More than one of the above","None of the above"],"answer":1},
+{"q":"Which DBMS allows recovery after failure?","options":["Backup","Logging","Recovery manager","More than one of the above","None of the above"],"answer":3},
+{"q":"Which key uniquely identifies a tuple?","options":["Foreign key","Primary key","Candidate key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which key can have NULL values?","options":["Primary","Candidate","Foreign","More than one of the above","None of the above"],"answer":2},
+{"q":"Which normal form removes partial dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form removes transitive dependency?","options":["2NF","3NF","BCNF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form handles multivalued dependency?","options":["3NF","BCNF","4NF","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which anomaly occurs during insertion?","options":["Insertion","Deletion","Update","More than one of the above","None of the above"],"answer":0},
+{"q":"Which key is minimal super key?","options":["Primary","Candidate","Foreign","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constraint enforces entity integrity?","options":["UNIQUE","NOT NULL","PRIMARY KEY","More than one of the above","None of the above"],"answer":2},
+{"q":"Which model uses entities and attributes?","options":["Relational","ER","Network","More than one of the above","None of the above"],"answer":1},
+{"q":"Which relationship connects weak entity?","options":["Strong","Identifying","Recursive","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which attribute uniquely identifies entity?","options":["Composite","Derived","Key","More than one of the above","None of the above"],"answer":2},
+{"q":"Which dependency determines normalization?","options":["Functional","Multivalued","Join","More than one of the above","None of the above"],"answer":0},
+{"q":"Which ER constraint defines participation?","options":["Cardinality","Key","Degree","More than one of the above","None of the above"],"answer":0},
+{"q":"Which ER attribute can be multi-valued?","options":["Simple","Composite","Multi-valued","More than one of the above","None of the above"],"answer":2},
+{"q":"Which normal form eliminates redundancy most?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":3},
+
+{"q":"Which key references primary key?","options":["Candidate","Foreign","Composite","More than one of the above","None of the above"],"answer":1},
+{"q":"Which attribute can be calculated?","options":["Stored","Derived","Key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which relationship degree connects same entity?","options":["Unary","Binary","Ternary","More than one of the above","None of the above"],"answer":0},
+{"q":"Which constraint ensures referential integrity?","options":["CHECK","FOREIGN KEY","UNIQUE","More than one of the above","None of the above"],"answer":1},
+{"q":"Which dependency violates BCNF?","options":["Trivial","Partial","Non-trivial","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which normal form is stricter than 3NF?","options":["2NF","BCNF","4NF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which ER diagram element represents relationship?","options":["Rectangle","Ellipse","Diamond","More than one of the above","None of the above"],"answer":2},
+{"q":"Which attribute is combination of others?","options":["Derived","Composite","Key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which schema maps ER to tables?","options":["Logical","Conceptual","Physical","More than one of the above","None of the above"],"answer":0},
+{"q":"Which dependency causes update anomaly?","options":["Functional","Transitive","Partial","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command defines table?","options":["INSERT","UPDATE","CREATE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL clause filters rows?","options":["GROUP BY","WHERE","HAVING","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command removes table permanently?","options":["DELETE","DROP","TRUNCATE","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command removes rows only?","options":["DROP","TRUNCATE","DELETE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL constraint avoids NULL?","options":["UNIQUE","CHECK","NOT NULL","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which join returns matching rows?","options":["Left","Right","Inner","More than one of the above","None of the above"],"answer":2},
+{"q":"Which join returns all rows from left table?","options":["Left","Right","Full","More than one of the above","None of the above"],"answer":0},
+{"q":"Which join gives Cartesian product?","options":["Inner","Cross","Natural","More than one of the above","None of the above"],"answer":1},
+{"q":"Which clause groups rows?","options":["WHERE","HAVING","GROUP BY","More than one of the above","None of the above"],"answer":2},
+{"q":"Which clause filters groups?","options":["WHERE","HAVING","ORDER BY","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which SQL function returns row count?","options":["SUM","COUNT","AVG","More than one of the above","None of the above"],"answer":1},
+{"q":"Which subquery executes first?","options":["Outer","Inner","Both","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator checks range?","options":["LIKE","IN","BETWEEN","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL keyword sorts output?","options":["GROUP BY","ORDER BY","WHERE","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL view stores query definition?","options":["Table","Index","View","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which index improves search speed?","options":["Dense","Sparse","Hash","More than one of the above","None of the above"],"answer":3},
+{"q":"Which index stores pointer to record?","options":["Primary","Secondary","Clustered","More than one of the above","None of the above"],"answer":1},
+{"q":"Which index uses hash function?","options":["B-tree","B+ tree","Hash","More than one of the above","None of the above"],"answer":2},
+{"q":"Which index maintains sorted order?","options":["Hash","B+ tree","Bitmap","More than one of the above","None of the above"],"answer":1},
+{"q":"Which index is fastest for equality search?","options":["Primary","Secondary","Hash","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which SQL command controls access?","options":["DDL","DML","DCL","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command saves transaction permanently?","options":["ROLLBACK","COMMIT","SAVEPOINT","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command undoes transaction?","options":["COMMIT","ROLLBACK","SAVEPOINT","More than one of the above","None of the above"],"answer":1},
+{"q":"Which command creates checkpoint?","options":["SAVEPOINT","COMMIT","ROLLBACK","More than one of the above","None of the above"],"answer":0},
+{"q":"Which SQL feature supports abstraction?","options":["View","Index","Trigger","More than one of the above","None of the above"],"answer":0},
+{"q":"Which property ensures all-or-nothing execution?","options":["Consistency","Isolation","Atomicity","More than one of the above","None of the above"],"answer":2},
+{"q":"Which ACID property maintains correctness?","options":["Atomicity","Consistency","Isolation","More than one of the above","None of the above"],"answer":1},
+{"q":"Which ACID property hides intermediate results?","options":["Atomicity","Isolation","Durability","More than one of the above","None of the above"],"answer":1},
+{"q":"Which ACID property ensures permanence?","options":["Consistency","Isolation","Durability","More than one of the above","None of the above"],"answer":2},
+{"q":"Which schedule is serializable?","options":["Concurrent","Serial","Both","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which concurrency protocol avoids deadlock?","options":["Locking","Timestamp","Validation","More than one of the above","None of the above"],"answer":1},
+{"q":"Which lock allows read only?","options":["Exclusive","Shared","Binary","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem occurs without isolation?","options":["Lost update","Dirty read","Unrepeatable read","More than one of the above","None of the above"],"answer":3},
+{"q":"Which schedule causes dirty read?","options":["Serializable","Recoverable","Non-recoverable","More than one of the above","None of the above"],"answer":2},
+{"q":"Which schedule allows rollback safely?","options":["Recoverable","Cascading","Non-recoverable","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which recovery technique uses logs?","options":["Shadow paging","Log based","Checkpoint","More than one of the above","None of the above"],"answer":1},
+{"q":"Which log record stores old value?","options":["Undo","Redo","Both","More than one of the above","None of the above"],"answer":0},
+{"q":"Which recovery method avoids logging?","options":["Log based","Shadow paging","Checkpoint","More than one of the above","None of the above"],"answer":1},
+{"q":"Which failure crashes DBMS only?","options":["Transaction","System","Media","More than one of the above","None of the above"],"answer":1},
+{"q":"Which failure loses disk data?","options":["Transaction","System","Media","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which isolation level is highest?","options":["Read committed","Repeatable read","Serializable","More than one of the above","None of the above"],"answer":2},
+{"q":"Which isolation level allows dirty read?","options":["Read uncommitted","Read committed","Repeatable read","More than one of the above","None of the above"],"answer":0},
+{"q":"Which problem is avoided by serializable level?","options":["Dirty read","Lost update","Phantom","More than one of the above","None of the above"],"answer":3},
+{"q":"Which concurrency control uses timestamps?","options":["Locking","Timestamp ordering","Validation","More than one of the above","None of the above"],"answer":1},
+{"q":"Which recovery ensures durability?","options":["Commit","Logging","Checkpoint","More than one of the above","None of the above"],"answer":1},
+{"q":"Which DBMS concept ensures that multiple transactions do not interfere?","options":["Atomicity","Isolation","Consistency","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL object automatically executes on data modification?","options":["View","Index","Trigger","More than one of the above","None of the above"],"answer":2},
+{"q":"Which dependency exists when X determines Y?","options":["Transitive","Multivalued","Functional","More than one of the above","None of the above"],"answer":2},
+{"q":"Which file organization is best for range queries?","options":["Heap","Hash","B+ Tree","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transaction property guarantees database survives crash?","options":["Atomicity","Isolation","Durability","More than one of the above","None of the above"],"answer":2}
+],
+
+
+  "cs_dbms_t2": [
+    {"q":"Which SQL command removes all records but keeps table structure intact without logging each row?","options":["DELETE","DROP","TRUNCATE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which join returns all rows when there is a match in either left or right table?","options":["Inner join","Left join","Right join","Full outer join","None of the above"],"answer":3},
+{"q":"Which SQL clause filters groups created by GROUP BY?","options":["WHERE","HAVING","ORDER BY","More than one of the above","None of the above"],"answer":1},
+{"q":"Which index is most efficient for range queries?","options":["Hash index","Bitmap index","B+ tree index","Sparse index","None of the above"],"answer":2},
+{"q":"Which isolation level avoids dirty reads but allows non-repeatable reads?","options":["Read uncommitted","Read committed","Repeatable read","Serializable","None of the above"],"answer":1},
+{"q":"Which phenomenon occurs when one transaction overwrites changes of another?","options":["Dirty read","Lost update","Phantom read","Deadlock","None of the above"],"answer":1},
+{"q":"Which SQL command is used to grant privileges?","options":["DML","DDL","DCL","TCL","None of the above"],"answer":2},
+{"q":"Which property ensures transaction results survive system crash?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":3},
+{"q":"Which indexing technique is best for equality search?","options":["B+ tree","Hash indexing","Bitmap indexing","Dense indexing","None of the above"],"answer":1},
+{"q":"Which concurrency control protocol uses growing and shrinking phases?","options":["Timestamp ordering","Two phase locking","Validation","Deadlock prevention","None of the above"],"answer":1},
+{"q":"Which SQL function returns total number of rows?","options":["SUM","AVG","COUNT","MAX","None of the above"],"answer":2},
+{"q":"Which join produces Cartesian product?","options":["Inner join","Cross join","Self join","Natural join","None of the above"],"answer":1},
+{"q":"Which transaction schedule is equivalent to serial execution?","options":["Recoverable","Serializable","Cascadeless","Strict","None of the above"],"answer":1},
+{"q":"Which lock allows multiple transactions to read same data?","options":["Exclusive","Binary","Shared","Update","None of the above"],"answer":2},
+{"q":"Which SQL constraint prevents duplicate values?","options":["CHECK","UNIQUE","DEFAULT","FOREIGN KEY","None of the above"],"answer":1},
+{"q":"Which SQL command permanently deletes table definition?","options":["DELETE","TRUNCATE","DROP","ALTER","None of the above"],"answer":2},
+{"q":"Which join removes duplicate columns automatically?","options":["Inner join","Natural join","Self join","Outer join","None of the above"],"answer":1},
+{"q":"Which SQL command is used to save a transaction point?","options":["COMMIT","ROLLBACK","SAVEPOINT","UNDO","None of the above"],"answer":2},
+{"q":"Which isolation level prevents phantom reads?","options":["Read committed","Repeatable read","Serializable","Read uncommitted","None of the above"],"answer":2},
+{"q":"Which problem occurs due to circular wait?","options":["Starvation","Deadlock","Livelock","Thrashing","None of the above"],"answer":1},
+{"q":"Which SQL keyword is mandatory in SELECT?","options":["FROM","WHERE","GROUP BY","ORDER BY","None of the above"],"answer":0},
+{"q":"Which recovery method uses before-image and after-image?","options":["Shadow paging","Immediate update","Deferred update","Checkpointing","None of the above"],"answer":1},
+{"q":"Which index stores pointer for every search key value?","options":["Dense index","Sparse index","Primary index","Secondary index","None of the above"],"answer":0},
+{"q":"Which SQL clause sorts the output?","options":["GROUP BY","WHERE","ORDER BY","HAVING","None of the above"],"answer":2},
+{"q":"Which ACID property ensures correctness of transaction?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":1},
+{"q":"Which type of dependency is removed in 4NF?","options":["Functional","Transitive","Partial","Multivalued","None of the above"],"answer":3},
+{"q":"Which SQL statement ends a transaction successfully?","options":["ROLLBACK","SAVEPOINT","COMMIT","END","None of the above"],"answer":2},
+{"q":"Which join returns all rows from left table?","options":["Right join","Inner join","Left join","Full join","None of the above"],"answer":2},
+{"q":"Which indexing is suitable for low cardinality attributes?","options":["Hash","Bitmap","B+ tree","Clustered","None of the above"],"answer":1},
+{"q":"Which anomaly is avoided by normalization?","options":["Insertion","Deletion","Update","More than one of the above","None of the above"],"answer":3},
+{"q":"Which concurrency problem is solved by strict 2PL?","options":["Deadlock","Cascading rollback","Starvation","Phantom read","None of the above"],"answer":1},
+{"q":"Which SQL clause restricts rows before grouping?","options":["WHERE","HAVING","ORDER BY","GROUP BY","None of the above"],"answer":0},
+{"q":"Which recovery technique uses checkpoints?","options":["Shadow paging","Log based recovery","Deferred update","Immediate update","None of the above"],"answer":1},
+{"q":"Which schedule allows cascading rollback?","options":["Strict","Cascadeless","Recoverable","Non-recoverable","None of the above"],"answer":3},
+{"q":"Which join matches rows based on equality condition?","options":["Theta join","Equi join","Cross join","Self join","None of the above"],"answer":1},
+{"q":"Which SQL command modifies table structure?","options":["INSERT","UPDATE","ALTER","DELETE","None of the above"],"answer":2},
+{"q":"Which isolation level gives highest consistency?","options":["Read committed","Repeatable read","Serializable","Read uncommitted","None of the above"],"answer":2},
+{"q":"Which lock is required for writing data?","options":["Shared","Exclusive","Binary","Update","None of the above"],"answer":1},
+{"q":"Which indexing stores only some search keys?","options":["Dense","Primary","Sparse","Secondary","None of the above"],"answer":2},
+{"q":"Which SQL operator is used with subqueries?","options":["IN","ANY","ALL","More than one of the above","None of the above"],"answer":3},
+{"q":"Which problem causes system to spend more time paging?","options":["Deadlock","Thrashing","Starvation","Fragmentation","None of the above"],"answer":1},
+{"q":"Which constraint enforces referential integrity?","options":["PRIMARY KEY","UNIQUE","FOREIGN KEY","CHECK","None of the above"],"answer":2},
+{"q":"Which index is automatically created with primary key?","options":["Secondary","Clustered","Dense","Sparse","None of the above"],"answer":1},
+{"q":"Which SQL keyword removes duplicates?","options":["ORDER BY","GROUP BY","DISTINCT","HAVING","None of the above"],"answer":2},
+{"q":"Which recovery method does not require log?","options":["Immediate update","Deferred update","Shadow paging","Checkpointing","None of the above"],"answer":2},
+{"q":"Which concurrency technique checks validity at commit time?","options":["Locking","Timestamp ordering","Validation","Deadlock prevention","None of the above"],"answer":2},
+{"q":"Which SQL view does not store data physically?","options":["Simple view","Complex view","Materialized view","Temporary table","None of the above"],"answer":0},
+{"q":"Which join combines rows from same table?","options":["Self join","Natural join","Cross join","Outer join","None of the above"],"answer":0},
+{"q":"Which SQL command removes specific rows?","options":["DROP","TRUNCATE","DELETE","REMOVE","None of the above"],"answer":2},
+{"q":"Which dependency violates BCNF?","options":["Trivial","Functional","Partial","Non-key dependency","None of the above"],"answer":3},
+{"q":"Which transaction state comes after active?","options":["Committed","Failed","Partially committed","Aborted","None of the above"],"answer":2},
+{"q":"Which SQL keyword is used to rename table?","options":["ALTER","RENAME","UPDATE","MODIFY","None of the above"],"answer":1},
+{"q":"Which join preserves unmatched rows from both tables?","options":["Left join","Right join","Inner join","Full outer join","None of the above"],"answer":3},
+{"q":"Which isolation level avoids lost update problem?","options":["Read committed","Repeatable read","Serializable","Read uncommitted","None of the above"],"answer":1},
+{"q":"Which index requires reorganization frequently?","options":["Dense","Sparse","Clustered","Secondary","None of the above"],"answer":2},
+{"q":"Which SQL command revokes privileges?","options":["DENY","REVOKE","REMOVE","DELETE","None of the above"],"answer":1},
+{"q":"Which recovery technique uses log file?","options":["Shadow paging","Log based recovery","Checkpointing","Deferred update","None of the above"],"answer":1},
+{"q":"Which problem occurs when two transactions wait indefinitely?","options":["Starvation","Deadlock","Livelock","Thrashing","None of the above"],"answer":1},
+{"q":"Which SQL clause is optional in SELECT?","options":["FROM","WHERE","ORDER BY","GROUP BY","None of the above"],"answer":2},
+{"q":"Which join matches rows with matching values?","options":["Equi join","Cross join","Self join","Outer join","None of the above"],"answer":0},
+{"q":"Which index improves performance of ORDER BY?","options":["Hash","Bitmap","B+ tree","Sparse","None of the above"],"answer":2},
+{"q":"Which transaction property ensures isolation from others?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":2},
+{"q":"Which SQL keyword creates a virtual table?","options":["TABLE","VIEW","INDEX","SCHEMA","None of the above"],"answer":1},
+{"q":"Which normalization form removes partial dependency?","options":["1NF","2NF","3NF","BCNF","None of the above"],"answer":1},
+{"q":"Which concurrency control avoids deadlock?","options":["Two phase locking","Timestamp ordering","Strict 2PL","Validation","None of the above"],"answer":1},
+{"q":"Which schedule allows rollback without cascading?","options":["Recoverable","Cascadeless","Strict","Serializable","None of the above"],"answer":1},
+{"q":"Which SQL operator compares a value to a set?","options":["IN","BETWEEN","LIKE","EXISTS","None of the above"],"answer":0},
+{"q":"Which indexing uses hash function?","options":["Dense","Sparse","Hash","Clustered","None of the above"],"answer":2},
+{"q":"Which anomaly occurs when deleting data?","options":["Insertion","Deletion","Update","Normalization","None of the above"],"answer":1},
+{"q":"Which SQL function returns highest value?","options":["SUM","MAX","AVG","COUNT","None of the above"],"answer":1},
+{"q":"Which transaction state indicates failure?","options":["Active","Committed","Failed","Partially committed","None of the above"],"answer":2},
+{"q":"Which SQL keyword limits number of rows?","options":["LIMIT","TOP","ROWNUM","More than one of the above","None of the above"],"answer":3},
+{"q":"Which index is built on non-key attribute?","options":["Primary","Secondary","Clustered","Sparse","None of the above"],"answer":1},
+{"q":"Which join is default in SQL?","options":["Inner join","Left join","Right join","Full join","None of the above"],"answer":0},
+{"q":"Which SQL clause groups rows?","options":["WHERE","GROUP BY","HAVING","ORDER BY","None of the above"],"answer":1},
+{"q":"Which SQL keyword checks existence of rows?","options":["IN","ANY","EXISTS","ALL","None of the above"],"answer":2},
+{"q":"Which recovery ensures atomicity?","options":["Undo","Redo","Undo/Redo","Checkpoint","None of the above"],"answer":2},
+{"q":"Which join combines tuples without condition?","options":["Inner","Outer","Cross","Self","None of the above"],"answer":2},
+{"q":"Which indexing reduces disk access?","options":["Dense","Sparse","Primary","Secondary","None of the above"],"answer":1},
+{"q":"Which SQL clause is used after GROUP BY?","options":["WHERE","HAVING","ORDER BY","LIMIT","None of the above"],"answer":1},
+{"q":"Which transaction property ensures no partial update?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":0},
+{"q":"Which concurrency control uses locks?","options":["Timestamp","Validation","Lock based","Optimistic","None of the above"],"answer":2},
+{"q":"Which SQL keyword deletes all rows quickly?","options":["DELETE","DROP","TRUNCATE","REMOVE","None of the above"],"answer":2},
+{"q":"Which anomaly occurs due to redundancy?","options":["Insertion","Deletion","Update","More than one of the above","None of the above"],"answer":3},
+{"q":"Which index keeps data physically sorted?","options":["Secondary","Clustered","Dense","Sparse","None of the above"],"answer":1},
+{"q":"Which SQL command starts a transaction?","options":["BEGIN","START TRANSACTION","OPEN","INIT","None of the above"],"answer":1},
+{"q":"Which join keeps unmatched rows from right table?","options":["Left join","Right join","Inner join","Self join","None of the above"],"answer":1},
+{"q":"Which index is fastest for equality lookup?","options":["B+ tree","Hash","Bitmap","Clustered","None of the above"],"answer":1},
+{"q":"Which SQL constraint enforces domain integrity?","options":["CHECK","UNIQUE","PRIMARY KEY","FOREIGN KEY","None of the above"],"answer":0},
+{"q":"Which recovery step redoes committed transactions?","options":["Undo","Redo","Abort","Checkpoint","None of the above"],"answer":1},
+{"q":"Which join eliminates duplicate columns?","options":["Inner","Natural","Cross","Self","None of the above"],"answer":1},
+{"q":"Which SQL keyword sorts data descending?","options":["ORDER BY DESC","SORT DESC","GROUP DESC","DESC","None of the above"],"answer":0},
+{"q":"Which concurrency problem causes inconsistent read?","options":["Dirty read","Lost update","Phantom read","Deadlock","None of the above"],"answer":0},
+{"q":"Which SQL feature improves query performance?","options":["View","Index","Trigger","Procedure","None of the above"],"answer":1},
+{"q":"Which DBMS component manages transactions?","options":["Query processor","Storage manager","Transaction manager","Buffer manager","None of the above"],"answer":2},
+{"q":"Which SQL keyword combines conditions?","options":["AND","OR","NOT","More than one of the above","None of the above"],"answer":3},
+{"q":"Which schedule prevents cascading rollback?","options":["Recoverable","Cascadeless","Strict","Serializable","None of the above"],"answer":2},
+{"q":"Which SQL object stores query result logically?","options":["Index","View","Trigger","Procedure","None of the above"],"answer":1},
+{"q":"Which indexing technique uses bitmaps?","options":["Hash","Dense","Bitmap","Sparse","None of the above"],"answer":2},
+{"q":"Which SQL statement removes view?","options":["DELETE","DROP","REMOVE","TRUNCATE","None of the above"],"answer":1}
+  ],
+
+
+
+
+  "cs_dsa_t1": [
+    {
+      "q": "Which data structure follows FIFO?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 1
+    }
+  ],
+
+  "cs_dsa_t2": [
+    {
+      "q": "Worst case time complexity of linear search is?",
+      "options": [
+        "O(1)",
+        "O(log n)",
+        "O(n)",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_oops_t1": [
+    {
+      "q": "Which concept allows same function name with different parameters?",
+      "options": [
+        "Inheritance",
+        "Encapsulation",
+        "Polymorphism",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_oops_t2": [
+    {
+      "q": "Which OOP feature hides data?",
+      "options": [
+        "Abstraction",
+        "Encapsulation",
+        "Inheritance",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 1
+    }
+  ],
+
+  "cs_cpp_t1": [
+    {
+      "q": "Which symbol is used for pointer in C?",
+      "options": [
+        "*",
+        "&",
+        "%",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 0
+    }
+  ],
+
+  "cs_cpp_t2": [
+    {
+      "q": "Which loop executes at least once?",
+      "options": [
+        "for",
+        "while",
+        "do-while",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_se_t1": [
+    {
+      "q": "Which SDLC model is linear?",
+      "options": [
+        "Agile",
+        "Spiral",
+        "Waterfall",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_se_t2": [
+    {
+      "q": "Which phase comes first in SDLC?",
+      "options": [
+        "Design",
+        "Coding",
+        "Requirement Analysis",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_net_t1": [
+    {
+      "q": "Which device works at OSI Layer 3?",
+      "options": [
+        "Hub",
+        "Switch",
+        "Router",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 2
+    }
+  ],
+
+  "cs_net_t2": [
+    {
+      "q": "Protocol number of TCP is?",
+      "options": [
+        "6",
+        "17",
+        "1",
+        "More than one of the above",
+        "None of the above"
+      ],
+      "answer": 0
+    }
+  ],
+"FLT_01":[
+{"q":"In a binary number system, each digit position has a weight which is a power of:","options":["2","8","10","More than one of the above","None of the above"],"answer":0},
+{"q":"Which logic gate produces a HIGH output only when all its inputs are HIGH?","options":["OR gate","AND gate","XOR gate","More than one of the above","None of the above"],"answer":1},
+{"q":"Which gate is known as a universal gate because it alone can implement any Boolean function?","options":["AND gate","OR gate","NAND gate","More than one of the above","None of the above"],"answer":3},
+{"q":"The 1’s complement of a binary number is obtained by:","options":["Adding 1 to the number","Subtracting 1 from the number","Inverting all bits","More than one of the above","None of the above"],"answer":2},
+{"q":"Which code is self-complementing and widely used in digital systems?","options":["BCD","Gray code","Excess-3 code","More than one of the above","None of the above"],"answer":2},
+{"q":"Which Boolean law is represented by the expression A + A = A?","options":["Idempotent law","Complement law","Identity law","More than one of the above","None of the above"],"answer":0},
+{"q":"How many cells are present in a Karnaugh map for four variables?","options":["8","12","16","More than one of the above","None of the above"],"answer":2},
+{"q":"Race-around condition generally occurs in which flip-flop?","options":["SR flip-flop","JK flip-flop","D flip-flop","More than one of the above","None of the above"],"answer":1},
+{"q":"Which flip-flop eliminates race-around condition without extra circuitry?","options":["SR flip-flop","JK flip-flop","Master-Slave JK flip-flop","More than one of the above","None of the above"],"answer":2},
+{"q":"Which combinational circuit converts binary information into decimal form?","options":["Encoder","Decoder","Multiplexer","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which part of CPU performs arithmetic as well as logical operations?","options":["Control Unit","ALU","Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which register stores the address of the next instruction to be executed?","options":["Instruction Register","Program Counter","Memory Address Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory is fastest among cache, RAM and secondary storage?","options":["RAM","Cache memory","Secondary memory","More than one of the above","None of the above"],"answer":1},
+{"q":"Which computer architecture uses separate memories for data and instructions?","options":["Von Neumann architecture","Harvard architecture","RISC architecture","More than one of the above","None of the above"],"answer":1},
+{"q":"Which phase of instruction cycle involves reading instruction from memory?","options":["Decode","Execute","Fetch","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which operating system executes jobs in batches without user interaction?","options":["Time sharing OS","Batch OS","Real time OS","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm is non-preemptive in nature?","options":["Round Robin","FCFS","Preemptive Priority","More than one of the above","None of the above"],"answer":1},
+{"q":"Deadlock is a situation where processes are:","options":["Executing simultaneously","Waiting indefinitely for resources","Sharing CPU equally","More than one of the above","None of the above"],"answer":1},
+{"q":"Which of the following is a necessary condition for deadlock?","options":["Mutual exclusion","Circular wait","Hold and wait","More than one of the above","None of the above"],"answer":3},
+{"q":"Thrashing in operating system is mainly due to excessive:","options":["CPU utilization","Paging activity","I/O operations","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which key uniquely identifies each record in a relational database table?","options":["Foreign key","Primary key","Candidate key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form removes partial dependency in a relation?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command permanently removes a table structure?","options":["DELETE","DROP","TRUNCATE","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL clause is used to restrict rows returned by a query?","options":["WHERE","GROUP BY","ORDER BY","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which data structure follows First-In First-Out principle?","options":["Stack","Queue","Tree","More than one of the above","None of the above"],"answer":1},
+{"q":"Worst-case time complexity of linear search algorithm is:","options":["O(1)","O(log n)","O(n)","More than one of the above","None of the above"],"answer":2},
+{"q":"Which traversal of Binary Search Tree gives elements in sorted order?","options":["Preorder","Postorder","Inorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data structure is mainly used to implement recursion?","options":["Queue","Stack","Array","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which protocol works at the transport layer of OSI model?","options":["IP","TCP","HTTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which network device operates at OSI layer 3?","options":["Hub","Switch","Router","More than one of the above","None of the above"],"answer":2},
+{"q":"What is the default port number of HTTP protocol?","options":["21","25","80","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OOP concept promotes code reusability?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OOP feature allows same function name with different parameter lists?","options":["Inheritance","Polymorphism","Encapsulation","More than one of the above","None of the above"],"answer":1},
+{"q":"Which symbol is used to declare pointer variable in C language?","options":["*","&","%","More than one of the above","None of the above"],"answer":0},
+{"q":"Which loop executes at least once irrespective of condition in C/C++?","options":["for","while","do-while","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SDLC model follows strictly linear and sequential phases?","options":["Agile","Spiral","Waterfall","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which addressing mode uses the operand value directly within the instruction itself?","options":["Immediate addressing","Direct addressing","Indirect addressing","More than one of the above","None of the above"],"answer":0},
+{"q":"Which register temporarily holds data fetched from memory before execution?","options":["Program Counter","Instruction Register","Memory Data Register","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory organization allows faster access by exploiting spatial and temporal locality?","options":["Virtual memory","Cache memory","Secondary storage","More than one of the above","None of the above"],"answer":1},
+{"q":"Which pipeline hazard occurs due to data dependency between instructions?","options":["Structural hazard","Control hazard","Data hazard","More than one of the above","None of the above"],"answer":2},
+{"q":"RISC architecture primarily emphasizes:","options":["Complex instructions","Reduced instruction set with simple operations","Microprogramming","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS mechanism allows multiple processes to share CPU efficiently by switching context?","options":["Paging","Context switching","Spooling","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm gives minimum average waiting time under ideal conditions?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":1},
+{"q":"Which page replacement algorithm may suffer from Belady’s anomaly?","options":["LRU","Optimal","FIFO","More than one of the above","None of the above"],"answer":2},
+{"q":"Which synchronization primitive uses busy waiting?","options":["Semaphore","Mutex","Spinlock","More than one of the above","None of the above"],"answer":2},
+{"q":"Which file allocation method provides best direct access performance?","options":["Contiguous allocation","Linked allocation","Indexed allocation","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which join returns only the matching rows from both tables?","options":["Left join","Right join","Inner join","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transaction property ensures database moves from one consistent state to another?","options":["Atomicity","Consistency","Isolation","More than one of the above","None of the above"],"answer":1},
+{"q":"Which index structure is commonly used to speed up range queries?","options":["Hash index","B+ tree index","Bitmap index","More than one of the above","None of the above"],"answer":1},
+{"q":"Which anomaly is prevented by proper normalization?","options":["Insertion anomaly","Deletion anomaly","Update anomaly","More than one of the above","None of the above"],"answer":3},
+{"q":"Which SQL constraint enforces domain integrity?","options":["PRIMARY KEY","FOREIGN KEY","CHECK","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which sorting algorithm has average time complexity O(n log n)?","options":["Bubble sort","Insertion sort","Merge sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data structure efficiently supports priority-based access?","options":["Queue","Deque","Heap","More than one of the above","None of the above"],"answer":2},
+{"q":"Which graph traversal uses a queue as its auxiliary data structure?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":1},
+{"q":"Which case causes worst-case performance for quicksort with naive pivot selection?","options":["Random order","Already sorted order","Nearly sorted order","More than one of the above","None of the above"],"answer":1},
+{"q":"Which hashing technique resolves collision by probing next available slots?","options":["Chaining","Open addressing","Rehashing","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OSI layer is responsible for end-to-end error control and flow control?","options":["Network layer","Transport layer","Session layer","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol provides reliable, connection-oriented service?","options":["UDP","IP","TCP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which addressing is used to uniquely identify a host on a network at layer 3?","options":["MAC address","IP address","Port number","More than one of the above","None of the above"],"answer":1},
+{"q":"Which routing algorithm is based on distance metrics like hop count?","options":["Link state","Distance vector","Flooding","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol resolves IP address to MAC address?","options":["RARP","ARP","ICMP","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP principle binds data and methods together?","options":["Abstraction","Encapsulation","Inheritance","More than one of the above","None of the above"],"answer":1},
+{"q":"Which concept allows a derived class to acquire properties of base class?","options":["Polymorphism","Encapsulation","Inheritance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which C++ feature supports function overloading?","options":["Templates","Namespaces","Compile-time polymorphism","More than one of the above","None of the above"],"answer":2},
+{"q":"Which storage class in C defines scope limited to a block and lifetime limited to execution?","options":["static","extern","auto","More than one of the above","None of the above"],"answer":2},
+{"q":"Which header is required to use STL containers like vector in C++?","options":["<stdio.h>","<iostream>","<vector>","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which SDLC phase focuses on transforming requirements into system architecture?","options":["Coding","Design","Testing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which testing technique validates individual program units in isolation?","options":["Integration testing","System testing","Unit testing","More than one of the above","None of the above"],"answer":2},
+{"q":"Which model emphasizes iterative development with continuous user feedback?","options":["Waterfall","Agile","V-Model","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures number of defects per size of software?","options":["Cyclomatic complexity","Defect density","Function points","More than one of the above","None of the above"],"answer":1},
+{"q":"Which documentation primarily describes how the system works internally?","options":["User manual","Technical documentation","Feasibility report","More than one of the above","None of the above"],"answer":1},
+{"q":"Which cache mapping technique allows a memory block to be placed in any cache line?","options":["Direct mapping","Associative mapping","Set associative mapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which CPU scheduling algorithm may cause starvation if priorities are not managed properly?","options":["FCFS","Round Robin","Priority scheduling","More than one of the above","None of the above"],"answer":2},
+{"q":"Which normal form ensures elimination of transitive dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data structure is best suited for implementing undo/redo operations?","options":["Queue","Deque","Stack","More than one of the above","None of the above"],"answer":2},
+{"q":"Which network topology provides highest reliability due to multiple paths?","options":["Bus","Ring","Mesh","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OOP principle focuses on showing only essential features to the user?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":2},
+{"q":"Which C storage class preserves variable value between function calls?","options":["auto","register","static","More than one of the above","None of the above"],"answer":2},
+{"q":"Which software testing technique is performed without executing the program?","options":["Black box testing","White box testing","Static testing","More than one of the above","None of the above"],"answer":2},
+{"q":"Which algorithm design technique is used in quicksort and mergesort?","options":["Dynamic programming","Greedy method","Divide and conquer","More than one of the above","None of the above"],"answer":2}
+
+],
+"FLT_02":[
+{"q":"Which number system uses positional weights based on powers of 16?","options":["Binary","Octal","Hexadecimal","More than one of the above","None of the above"],"answer":2},
+{"q":"Which logic gate gives output LOW only when all inputs are HIGH?","options":["AND","OR","NAND","More than one of the above","None of the above"],"answer":2},
+{"q":"Gray code is mainly used to reduce errors during:","options":["Arithmetic operations","Data transmission","Analog to digital conversion","More than one of the above","None of the above"],"answer":2},
+{"q":"Which Boolean law is represented by A + 0 = A?","options":["Idempotent law","Identity law","Null law","More than one of the above","None of the above"],"answer":1},
+{"q":"How many minterms are possible for a Boolean function with 3 variables?","options":["6","8","16","More than one of the above","None of the above"],"answer":1},
+{"q":"Which flip-flop toggles its output when input is HIGH?","options":["SR","JK","T","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory element stores binary information?","options":["Latch","Flip-flop","Register","More than one of the above","None of the above"],"answer":3},
+{"q":"Which combinational circuit selects one input from many?","options":["Encoder","Decoder","Multiplexer","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which register holds the instruction currently being executed?","options":["Program Counter","Instruction Register","Memory Address Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing mode requires only the instruction itself to supply the operand?","options":["Immediate","Direct","Indexed","More than one of the above","None of the above"],"answer":0},
+{"q":"Which memory hierarchy level has the largest storage capacity?","options":["Cache","Main memory","Secondary memory","More than one of the above","None of the above"],"answer":2},
+{"q":"Which pipeline stage interprets the instruction fetched from memory?","options":["Fetch","Decode","Execute","More than one of the above","None of the above"],"answer":1},
+{"q":"CISC architecture is characterized by:","options":["Simple instructions","Large instruction set","Fixed instruction length","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS supports simultaneous execution of multiple users?","options":["Batch OS","Time-sharing OS","Embedded OS","More than one of the above","None of the above"],"answer":1},
+{"q":"Which CPU scheduling algorithm is best suited for time-sharing systems?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory management technique eliminates external fragmentation?","options":["Segmentation","Paging","Swapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which deadlock handling method ignores deadlock completely?","options":["Detection","Prevention","Avoidance","Ostrich approach","None of the above"],"answer":3},
+{"q":"Which system call creates a new process in UNIX?","options":["exec()","fork()","wait()","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which database key can have NULL values?","options":["Primary key","Foreign key","Candidate key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form removes transitive dependency?","options":["2NF","3NF","BCNF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command is used to remove specific rows from a table?","options":["DROP","TRUNCATE","DELETE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which isolation level provides highest consistency?","options":["Read uncommitted","Read committed","Serializable","More than one of the above","None of the above"],"answer":2},
+{"q":"Which file organization is best for random access?","options":["Sequential","Indexed","Heap","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which data structure is used in breadth-first search?","options":["Stack","Queue","Priority queue","More than one of the above","None of the above"],"answer":1},
+{"q":"Worst-case time complexity of binary search is:","options":["O(1)","O(log n)","O(n)","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is stable by nature?","options":["Quick sort","Heap sort","Merge sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which algorithmic technique is used in Huffman coding?","options":["Dynamic programming","Greedy","Divide and conquer","More than one of the above","None of the above"],"answer":1},
+{"q":"Which data structure is most suitable for implementing BFS in graphs?","options":["Array","Stack","Queue","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OSI layer performs logical addressing?","options":["Data link","Network","Transport","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol is used for reliable data transfer over the internet?","options":["UDP","IP","TCP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which device divides a network into multiple collision domains?","options":["Hub","Repeater","Switch","More than one of the above","None of the above"],"answer":2},
+{"q":"Which routing protocol uses hop count as metric?","options":["OSPF","RIP","BGP","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP principle allows an object to take many forms?","options":["Encapsulation","Inheritance","Polymorphism","More than one of the above","None of the above"],"answer":2},
+{"q":"Which C++ concept allows compile-time polymorphism?","options":["Virtual functions","Templates","Inheritance","More than one of the above","None of the above"],"answer":1},
+{"q":"Which keyword prevents a function from being overridden?","options":["static","final","const","More than one of the above","None of the above"],"answer":1},
+{"q":"Which loop control statement skips current iteration?","options":["break","continue","return","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SDLC model is best when requirements are well defined and stable?","options":["Agile","Spiral","Waterfall","More than one of the above","None of the above"],"answer":2},
+{"q":"Which cache coherence problem arises in multiprocessor systems?","options":["Cache miss","Dirty bit","Inconsistent data","More than one of the above","None of the above"],"answer":2},
+{"q":"Which technique improves CPU utilization by overlapping I/O and computation?","options":["Spooling","Multiprogramming","Multithreading","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling policy may lead to convoy effect?","options":["Round Robin","FCFS","SJF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which page replacement algorithm is based on least recently used principle?","options":["FIFO","LRU","Optimal","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OS structure organizes kernel services as modules?","options":["Monolithic","Layered","Microkernel","More than one of the above","None of the above"],"answer":3},
+
+{"q":"Which DBMS index uses hashing technique?","options":["B-tree index","B+ tree index","Hash index","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transaction isolation problem occurs due to uncommitted data?","options":["Lost update","Dirty read","Phantom read","More than one of the above","None of the above"],"answer":1},
+{"q":"Which relational algebra operation selects rows satisfying a condition?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL function returns number of rows in a table?","options":["SUM()","COUNT()","AVG()","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constraint enforces entity integrity?","options":["FOREIGN KEY","UNIQUE","PRIMARY KEY","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which algorithm finds shortest path in a weighted graph with non-negative weights?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data structure supports dynamic memory allocation efficiently?","options":["Array","Linked list","Stack","More than one of the above","None of the above"],"answer":1},
+{"q":"Which tree structure is height balanced?","options":["Binary tree","AVL tree","Heap","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal is used to delete a tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which sorting algorithm works by repeatedly selecting minimum element?","options":["Merge sort","Quick sort","Selection sort","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which protocol is used to report errors and control messages in IP networks?","options":["ARP","ICMP","TCP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which network device operates at data link layer?","options":["Router","Switch","Gateway","More than one of the above","None of the above"],"answer":1},
+{"q":"Which technique converts private IP to public IP?","options":["Subnetting","NAT","Tunneling","More than one of the above","None of the above"],"answer":1},
+{"q":"Which multiple access technique is used in Ethernet?","options":["FDMA","TDMA","CSMA/CD","More than one of the above","None of the above"],"answer":2},
+{"q":"Which layer provides encryption and compression?","options":["Presentation layer","Session layer","Application layer","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which OOP concept allows runtime binding?","options":["Encapsulation","Inheritance","Dynamic polymorphism","More than one of the above","None of the above"],"answer":2},
+{"q":"Which keyword is used to access base class members in C++?","options":["this","super","scope resolution","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator is used for dynamic memory allocation in C++?","options":["malloc","calloc","new","More than one of the above","None of the above"],"answer":2},
+{"q":"Which C function deallocates memory allocated by malloc()?","options":["delete","free","remove","More than one of the above","None of the above"],"answer":1},
+{"q":"Which type of inheritance causes ambiguity problem?","options":["Single","Multiple","Multilevel","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which software metric measures complexity of control flow?","options":["Function point","Cyclomatic complexity","LOC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which testing validates interaction between integrated modules?","options":["Unit testing","System testing","Integration testing","More than one of the above","None of the above"],"answer":2},
+{"q":"Which maintenance is performed to add new features?","options":["Corrective","Adaptive","Perfective","More than one of the above","None of the above"],"answer":2},
+{"q":"Which model uses verification and validation in parallel?","options":["Waterfall","Agile","V-model","More than one of the above","None of the above"],"answer":2},
+{"q":"Which document defines system functionality from user perspective?","options":["Design document","Requirement specification","Test plan","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which data type occupies maximum memory in C?","options":["int","float","double","More than one of the above","None of the above"],"answer":2},
+{"q":"Which loop is entry-controlled in C language?","options":["for","do-while","while","More than one of the above","None of the above"],"answer":3},
+{"q":"Which preprocessor directive includes header files?","options":["#define","#include","#pragma","More than one of the above","None of the above"],"answer":1},
+{"q":"Which storage class gives fastest access?","options":["auto","static","register","More than one of the above","None of the above"],"answer":2},
+{"q":"Which keyword prevents modification of variable value?","options":["volatile","static","const","More than one of the above","None of the above"],"answer":2},
+{"q":"Which scheduling algorithm dynamically adjusts priorities to prevent starvation?","options":["FCFS","Aging","Round Robin","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory management scheme allows a process to be larger than physical memory?","options":["Paging","Segmentation","Virtual memory","More than one of the above","None of the above"],"answer":2},
+{"q":"Which normal form removes multivalued dependency?","options":["2NF","3NF","BCNF","4NF","None of the above"],"answer":3},
+{"q":"Which tree traversal is used to copy a binary tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol is responsible for reliable file transfer over TCP/IP?","options":["FTP","SMTP","SNMP","More than one of the above","None of the above"],"answer":0},
+{"q":"Which OOP feature resolves ambiguity in multiple inheritance using virtual base class?","options":["Encapsulation","Polymorphism","Virtual inheritance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which C++ concept ensures that same interface can have different implementations at runtime?","options":["Templates","Operator overloading","Dynamic binding","More than one of the above","None of the above"],"answer":2},
+{"q":"Which software process model is most suitable for risk-heavy projects?","options":["Waterfall","V-Model","Spiral","More than one of the above","None of the above"],"answer":2}
+],
+
+
+"FLT_03":[
+{"q":"Which number representation is most suitable for representing negative numbers in binary systems?","options":["1’s complement","2’s complement","Sign magnitude","More than one of the above","None of the above"],"answer":1},
+{"q":"Which logic gate can be used to implement NOT operation alone?","options":["AND","OR","NAND","More than one of the above","None of the above"],"answer":2},
+{"q":"Which code minimizes errors during mechanical position sensing?","options":["BCD","Gray code","ASCII","More than one of the above","None of the above"],"answer":1},
+{"q":"Which Boolean theorem is used to simplify complement of a function?","options":["De Morgan’s theorem","Idempotent law","Distributive law","More than one of the above","None of the above"],"answer":0},
+{"q":"How many maxterms are possible for a Boolean function of n variables?","options":["2n","2^n","n^2","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which flip-flop is preferred for counters because of its toggle property?","options":["D","JK","T","More than one of the above","None of the above"],"answer":2},
+{"q":"Which circuit adds binary numbers and also produces carry output?","options":["Half adder","Full adder","Comparator","More than one of the above","None of the above"],"answer":1},
+{"q":"Which register temporarily stores data during arithmetic operations?","options":["MAR","Accumulator","PC","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which addressing mode supports array access efficiently?","options":["Immediate","Indexed","Direct","More than one of the above","None of the above"],"answer":1},
+{"q":"Which architecture focuses on pipelining and compiler optimization?","options":["CISC","RISC","SISD","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS component is responsible for managing system calls?","options":["Kernel","Shell","File system","More than one of the above","None of the above"],"answer":0},
+{"q":"Which scheduling algorithm may cause starvation?","options":["FCFS","Priority scheduling","Round Robin","More than one of the above","None of the above"],"answer":1},
+{"q":"Which technique prevents deadlock by ensuring safe state?","options":["Detection","Avoidance","Recovery","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory suffers from internal fragmentation?","options":["Paging","Segmentation","Virtual memory","More than one of the above","None of the above"],"answer":0},
+{"q":"Which system call replaces process image with new program?","options":["fork()","exec()","wait()","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which DBMS component ensures atomicity and durability?","options":["Query processor","Transaction manager","Storage manager","More than one of the above","None of the above"],"answer":1},
+{"q":"Which index structure maintains sorted order of keys?","options":["Hash index","B-tree index","Bitmap index","More than one of the above","None of the above"],"answer":1},
+{"q":"Which relational operation combines tuples from two relations?","options":["Selection","Projection","Join","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL keyword removes duplicate rows from result set?","options":["DISTINCT","UNIQUE","DELETE","More than one of the above","None of the above"],"answer":0},
+{"q":"Which DB anomaly occurs when modifying data inconsistently?","options":["Insertion","Deletion","Update","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which data structure is best for implementing recursion stack?","options":["Queue","Stack","Heap","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm finds minimum spanning tree?","options":["Dijkstra","Prim","Bellman-Ford","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is in-place and unstable?","options":["Merge sort","Insertion sort","Quick sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which case gives best performance for insertion sort?","options":["Reverse sorted","Random","Already sorted","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data structure supports LIFO access?","options":["Queue","Stack","Deque","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which protocol uses three-way handshake?","options":["UDP","TCP","HTTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which layer performs framing?","options":["Physical","Data link","Network","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing identifies application process uniquely?","options":["IP address","MAC address","Port number","More than one of the above","None of the above"],"answer":2},
+{"q":"Which topology has highest cabling cost?","options":["Bus","Ring","Mesh","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory allocation strategy allocates the smallest sufficient block to a process?","options":["First fit","Best fit","Worst fit","More than one of the above","None of the above"],"answer":1},
+{"q":"Which file system structure maintains a table of file descriptors?","options":["FAT","Inode","NTFS","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm is most suitable for real-time systems?","options":["FCFS","Round Robin","Earliest Deadline First","More than one of the above","None of the above"],"answer":2},
+{"q":"Which condition must hold to avoid deadlock according to Coffman conditions?","options":["Mutual exclusion","Circular wait","Preemption","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OS service provides protection and security mechanisms?","options":["File system","Process management","Kernel","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which index stores pointers only at leaf nodes?","options":["B-tree","B+ tree","Hash index","More than one of the above","None of the above"],"answer":1},
+{"q":"Which concurrency control technique uses timestamps?","options":["Locking","Timestamp ordering","Two-phase locking","More than one of the above","None of the above"],"answer":1},
+{"q":"Which relational algebra operation removes duplicate tuples?","options":["Union","Difference","Projection","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL clause is used to group rows having same values?","options":["WHERE","GROUP BY","HAVING","More than one of the above","None of the above"],"answer":1},
+{"q":"Which join includes all rows from left table and matching rows from right table?","options":["Inner join","Right join","Left join","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which data structure is used to evaluate postfix expression?","options":["Queue","Stack","Tree","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm is used to detect cycle in a graph?","options":["Dijkstra","DFS","Prim","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting algorithm has worst-case time complexity O(n²)?","options":["Merge sort","Heap sort","Quick sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which hashing collision resolution uses linked lists?","options":["Open addressing","Linear probing","Chaining","More than one of the above","None of the above"],"answer":2},
+{"q":"Which tree is used to implement priority queue efficiently?","options":["Binary search tree","AVL tree","Heap","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which protocol is used for secure web communication?","options":["HTTP","FTP","HTTPS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which device operates at both data link and network layer?","options":["Router","Layer-3 switch","Hub","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing method uses subnet mask?","options":["MAC addressing","IP addressing","Port addressing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which multiple access protocol avoids collisions by time slicing?","options":["CSMA/CD","ALOHA","TDMA","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol is used to send e-mails?","options":["POP3","SMTP","IMAP","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP concept is achieved using abstract classes?","options":["Encapsulation","Abstraction","Inheritance","More than one of the above","None of the above"],"answer":1},
+{"q":"Which keyword allows method overriding at runtime in C++?","options":["static","virtual","inline","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator is overloaded for dynamic memory allocation?","options":["malloc","new","alloc","More than one of the above","None of the above"],"answer":1},
+{"q":"Which feature prevents copying of objects implicitly?","options":["Destructor","Copy constructor","Private constructor","More than one of the above","None of the above"],"answer":2},
+{"q":"Which loop is best suited when number of iterations is known beforehand?","options":["while","do-while","for","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which testing ensures software meets user requirements?","options":["Unit testing","System testing","Acceptance testing","More than one of the above","None of the above"],"answer":2},
+{"q":"Which model emphasizes rapid development using prototypes?","options":["Waterfall","Prototype model","V-model","More than one of the above","None of the above"],"answer":1},
+{"q":"Which maintenance corrects errors found after deployment?","options":["Adaptive","Corrective","Perfective","More than one of the above","None of the above"],"answer":1},
+{"q":"Which diagram represents interaction between objects over time?","options":["Class diagram","Use case diagram","Sequence diagram","More than one of the above","None of the above"],"answer":2},
+{"q":"Which metric measures number of executable lines of code?","options":["Function point","LOC","Cyclomatic complexity","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction is used to halt the CPU execution?","options":["STOP","HLT","EXIT","More than one of the above","None of the above"],"answer":1},
+{"q":"Which register temporarily holds data fetched from memory?","options":["MAR","MDR","PC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which architecture separates data and instruction memory completely?","options":["Von Neumann","Harvard","RISC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing mode does not require memory reference?","options":["Direct","Indirect","Immediate","More than one of the above","None of the above"],"answer":2},
+{"q":"Which unit controls data flow between CPU and memory?","options":["ALU","Control Unit","Register","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which page replacement algorithm may suffer from Belady’s anomaly?","options":["LRU","FIFO","Optimal","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm minimizes average waiting time theoretically?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call creates a new process in Unix?","options":["exec","fork","wait","More than one of the above","None of the above"],"answer":1},
+{"q":"Which file allocation method avoids external fragmentation?","options":["Contiguous","Linked","Indexed","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory management technique uses pages and frames?","options":["Segmentation","Paging","Swapping","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes transitive dependency?","options":["2NF","3NF","BCNF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which key can have NULL values?","options":["Primary key","Foreign key","Candidate key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operation is used to combine tuples from two relations?","options":["Selection","Projection","Join","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL constraint ensures uniqueness of values?","options":["NOT NULL","CHECK","UNIQUE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which indexing technique uses hash function?","options":["B-tree","B+ tree","Hash index","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which algorithm is used to find minimum spanning tree?","options":["Dijkstra","Kruskal","Bellman-Ford","More than one of the above","None of the above"],"answer":1},
+{"q":"Which data structure is best for implementing recursion?","options":["Queue","Array","Stack","More than one of the above","None of the above"],"answer":2},
+{"q":"Which traversal technique uses queue internally?","options":["DFS","Inorder","BFS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which sorting algorithm is stable?","options":["Heap sort","Quick sort","Merge sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which case gives best time complexity for insertion sort?","options":["Sorted array","Reverse array","Random array","More than one of the above","None of the above"],"answer":0},
+{"q":"Which software quality attribute refers to ease of modification after deployment?","options":["Reliability","Maintainability","Portability","More than one of the above","None of the above"],"answer":1}
+],
+
+
+"FLT_04": [
+  {"q":"Which logic gate produces output 0 only when all inputs are 1?","options":["AND","OR","NAND","More than one of the above","None of the above"],"answer":2},
+{"q":"Which number system uses base 16?","options":["Binary","Octal","Decimal","Hexadecimal","None of the above"],"answer":3},
+{"q":"Which flip-flop toggles its output on every clock pulse?","options":["SR","JK","T","More than one of the above","None of the above"],"answer":2},
+{"q":"Which code is used to reduce errors during data transmission?","options":["BCD","Gray","Hamming","More than one of the above","None of the above"],"answer":2},
+{"q":"Which Boolean law states A + 0 = A?","options":["Identity law","Null law","Idempotent law","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which CPU register holds the address of next instruction?","options":["IR","PC","MAR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction format has opcode and operand only?","options":["Zero address","One address","Two address","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory stores BIOS permanently?","options":["RAM","Cache","ROM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which architecture emphasizes reduced instruction set?","options":["CISC","RISC","VLIW","More than one of the above","None of the above"],"answer":1},
+{"q":"Which register stores instruction currently being executed?","options":["PC","IR","Accumulator","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS component handles interrupt requests?","options":["Shell","Kernel","File system","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm gives each process equal CPU time?","options":["FCFS","Priority","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory suffers from external fragmentation?","options":["Paging","Segmentation","Cache","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call replaces process image with new program?","options":["fork","wait","exec","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OS supports multiprogramming?","options":["Batch OS","Single user OS","Modern OS","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which relational operation selects rows?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which key uniquely identifies tuple in a relation?","options":["Candidate key","Primary key","Foreign key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command is DDL?","options":["INSERT","UPDATE","CREATE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which constraint enforces referential integrity?","options":["UNIQUE","CHECK","FOREIGN KEY","More than one of the above","None of the above"],"answer":2},
+{"q":"Which normal form eliminates redundancy?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which data structure allows insertion at one end and deletion at both ends?","options":["Queue","Deque","Stack","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm is used for shortest path in weighted graph?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":2},
+{"q":"Which sorting algorithm is in-place?","options":["Merge sort","Heap sort","Quick sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which structure represents hierarchical data?","options":["Graph","Tree","Queue","More than one of the above","None of the above"],"answer":1},
+{"q":"Which hashing technique uses probing?","options":["Chaining","Open addressing","Bucket hashing","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which protocol resolves IP to MAC address?","options":["ARP","RARP","ICMP","More than one of the above","None of the above"],"answer":0},
+{"q":"Which OSI layer handles encryption?","options":["Transport","Session","Presentation","More than one of the above","None of the above"],"answer":2},
+{"q":"Which network topology has highest fault tolerance?","options":["Bus","Ring","Mesh","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transmission mode allows simultaneous send and receive?","options":["Simplex","Half duplex","Full duplex","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol uses port 21?","options":["FTP","SMTP","HTTP","More than one of the above","None of the above"],"answer":0},
+{"q":"Which addressing mode calculates operand address at runtime?","options":["Immediate","Direct","Indirect","More than one of the above","None of the above"],"answer":2},
+{"q":"Which register stores operand for ALU operations?","options":["PC","IR","Accumulator","More than one of the above","None of the above"],"answer":2},
+{"q":"Which pipeline hazard occurs due to resource conflict?","options":["Structural","Data","Control","More than one of the above","None of the above"],"answer":0},
+{"q":"Which memory access time is smallest?","options":["Cache","RAM","Secondary storage","More than one of the above","None of the above"],"answer":0},
+{"q":"Which architecture uses microprogrammed control unit?","options":["RISC","CISC","VLIW","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS technique improves CPU utilization by overlapping I/O?","options":["Spooling","Swapping","Paging","More than one of the above","None of the above"],"answer":0},
+{"q":"Which scheduling algorithm may cause starvation?","options":["FCFS","Round Robin","Priority","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory management scheme eliminates external fragmentation?","options":["Segmentation","Paging","Swapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call suspends process execution temporarily?","options":["wait","sleep","exit","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OS supports virtual memory?","options":["Batch OS","Modern OS","Single user OS","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes multivalued dependency?","options":["3NF","BCNF","4NF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command removes all rows but keeps table structure?","options":["DELETE","DROP","TRUNCATE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which relational operation selects columns?","options":["Selection","Projection","Union","More than one of the above","None of the above"],"answer":1},
+{"q":"Which join produces Cartesian product?","options":["Inner join","Natural join","Cross join","More than one of the above","None of the above"],"answer":2},
+{"q":"Which constraint ensures domain integrity?","options":["CHECK","FOREIGN KEY","UNIQUE","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which data structure is used in BFS traversal?","options":["Stack","Queue","Tree","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is not comparison based?","options":["Quick sort","Merge sort","Radix sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which case gives worst complexity for insertion sort?","options":["Sorted array","Reverse array","Random array","More than one of the above","None of the above"],"answer":1},
+{"q":"Which data structure supports priority scheduling?","options":["Queue","Heap","Stack","More than one of the above","None of the above"],"answer":1},
+{"q":"Which graph traversal uses recursion?","options":["BFS","DFS","Both","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which protocol provides error reporting in IP network?","options":["ARP","ICMP","TCP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OSI layer handles flow control?","options":["Network","Transport","Session","More than one of the above","None of the above"],"answer":1},
+{"q":"Which network device breaks collision domain?","options":["Hub","Repeater","Switch","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol uses port 443?","options":["HTTP","HTTPS","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing is used in IPv6?","options":["32-bit","64-bit","128-bit","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OOP concept binds code and data together?","options":["Inheritance","Encapsulation","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which C++ feature supports runtime polymorphism?","options":["Templates","Function overloading","Virtual function","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator cannot be overloaded in C++?","options":["++","?:","=","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constructor is called when object goes out of scope?","options":["Copy","Parameterized","Destructor","More than one of the above","None of the above"],"answer":2},
+{"q":"Which keyword prevents inheritance in C++?","options":["static","final","private","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SDLC model is best when requirements are well defined?","options":["Agile","Spiral","Waterfall","More than one of the above","None of the above"],"answer":2},
+{"q":"Which testing is done without knowledge of internal code?","options":["White box","Black box","Unit testing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures complexity of program control flow?","options":["LOC","Function point","Cyclomatic complexity","More than one of the above","None of the above"],"answer":2},
+{"q":"Which maintenance adapts software to new environment?","options":["Corrective","Adaptive","Perfective","More than one of the above","None of the above"],"answer":1},
+{"q":"Which UML diagram shows system functionality from user view?","options":["Class diagram","Use case diagram","Sequence diagram","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which compiler phase removes comments and white spaces?","options":["Lexical analysis","Syntax analysis","Semantic analysis","More than one of the above","None of the above"],"answer":0},
+{"q":"Which parsing technique is top-down?","options":["LR","SLR","Recursive descent","More than one of the above","None of the above"],"answer":2},
+{"q":"Which grammar is accepted by finite automata?","options":["Type-0","Type-1","Type-3","More than one of the above","None of the above"],"answer":2},
+{"q":"Which automaton uses stack memory?","options":["FA","PDA","Turing machine","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem is undecidable?","options":["Halting problem","Shortest path","Sorting","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which language uses garbage collection automatically?","options":["C","C++","Java","More than one of the above","None of the above"],"answer":2},
+{"q":"Which statement skips current iteration in loop?","options":["break","continue","return","More than one of the above","None of the above"],"answer":1},
+{"q":"Which pointer points to first element of array?","options":["Array name","Null pointer","Void pointer","More than one of the above","None of the above"],"answer":0},
+{"q":"Which header file is required for file handling in C?","options":["stdio.h","stdlib.h","string.h","More than one of the above","None of the above"],"answer":0},
+{"q":"Which operator has highest precedence in C?","options":["*","++","=","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS supports symmetric multiprocessing?","options":["Single user OS","Distributed OS","Modern OS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which scheduling algorithm is preemptive?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which deadlock recovery method kills processes?","options":["Preemption","Detection","Avoidance","More than one of the above","None of the above"],"answer":0},
+{"q":"Which memory is accessed directly by CPU?","options":["Cache","Secondary memory","Virtual memory","More than one of the above","None of the above"],"answer":0},
+{"q":"Which system uses logical address space larger than physical memory?","options":["Paging","Virtual memory","Segmentation","More than one of the above","None of the above"],"answer":1}
+],
+
+
+"FLT_05": [
+  
+{"q":"Which Boolean law states A + 0 = A?","options":["Identity law","Null law","Idempotent law","More than one of the above","None of the above"],"answer":0},
+{"q":"Which number system uses base 16?","options":["Binary","Octal","Decimal","Hexadecimal","None of the above"],"answer":3},
+{"q":"Which flip-flop eliminates race around condition?","options":["SR","JK","Master-Slave JK","More than one of the above","None of the above"],"answer":2},
+{"q":"Which combinational circuit performs subtraction?","options":["Adder","Subtractor","Encoder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which K-map grouping gives minimum expression?","options":["Smallest group","Largest possible group","Single cell","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which register holds instruction currently being executed?","options":["PC","IR","MAR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which architecture separates data and instruction memory?","options":["Von Neumann","Harvard","CISC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which CPU component generates control signals?","options":["ALU","Register","Control Unit","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory is directly accessed by CPU?","options":["Cache","Secondary","Virtual","More than one of the above","None of the above"],"answer":0},
+{"q":"Which instruction format has no address field?","options":["Zero address","One address","Two address","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which scheduling algorithm gives minimum average waiting time?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OS component handles deadlock?","options":["Memory manager","Process manager","File system","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call creates a new process?","options":["wait","fork","exec","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory management uses page tables?","options":["Segmentation","Paging","Swapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which condition is NOT necessary for deadlock?","options":["Mutual exclusion","Preemption","Hold and wait","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes transitive dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command modifies table structure?","options":["INSERT","UPDATE","ALTER","More than one of the above","None of the above"],"answer":2},
+{"q":"Which relational operator combines tuples?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":2},
+{"q":"Which key uniquely identifies tuple?","options":["Foreign key","Primary key","Composite key","More than one of the above","None of the above"],"answer":1},
+{"q":"Which anomaly occurs when deleting data?","options":["Insertion","Deletion","Update","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which data structure is used for function calls?","options":["Queue","Stack","Heap","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is stable?","options":["Quick sort","Heap sort","Merge sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which tree has maximum children per node?","options":["Binary tree","AVL tree","B-tree","More than one of the above","None of the above"],"answer":2},
+{"q":"Which algorithm finds shortest path?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":2},
+{"q":"Which traversal uses queue?","options":["DFS","BFS","Inorder","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which protocol resolves IP to MAC?","options":["ARP","RARP","ICMP","More than one of the above","None of the above"],"answer":0},
+{"q":"Which OSI layer performs encryption?","options":["Session","Presentation","Transport","More than one of the above","None of the above"],"answer":1},
+{"q":"Which topology has highest reliability?","options":["Bus","Star","Mesh","More than one of the above","None of the above"],"answer":2},
+{"q":"Which port is used by FTP control?","options":["20","21","23","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing is used in classless routing?","options":["Classful","CIDR","Subnet","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OOP concept allows multiple inheritance?","options":["Encapsulation","Abstraction","Inheritance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which binding occurs at runtime?","options":["Static","Early","Dynamic","More than one of the above","None of the above"],"answer":2},
+{"q":"Which C++ feature supports code reuse?","options":["Inheritance","Polymorphism","Encapsulation","More than one of the above","None of the above"],"answer":0},
+{"q":"Which function cannot be overloaded?","options":["Constructor","Destructor","Operator","More than one of the above","None of the above"],"answer":1},
+{"q":"Which keyword allocates memory dynamically in C++?","options":["malloc","new","alloc","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which loop checks condition after execution?","options":["for","while","do-while","More than one of the above","None of the above"],"answer":2},
+{"q":"Which header is required for string functions?","options":["stdio.h","string.h","stdlib.h","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator accesses structure member via pointer?","options":[".","*","->","More than one of the above","None of the above"],"answer":2},
+{"q":"Which type conversion is unsafe?","options":["Implicit","Explicit","Type casting","More than one of the above","None of the above"],"answer":0},
+{"q":"Which data type holds address?","options":["int","float","pointer","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which SDLC phase defines feasibility?","options":["Design","Planning","Requirement analysis","More than one of the above","None of the above"],"answer":1},
+{"q":"Which testing ensures modules work together?","options":["Unit","Integration","System","More than one of the above","None of the above"],"answer":1},
+{"q":"Which model supports incremental delivery?","options":["Waterfall","Agile","V-model","More than one of the above","None of the above"],"answer":1},
+{"q":"Which maintenance fixes errors?","options":["Adaptive","Perfective","Corrective","More than one of the above","None of the above"],"answer":2},
+{"q":"Which diagram shows object interaction?","options":["Class","Sequence","Use case","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which compiler phase builds syntax tree?","options":["Lexical","Syntax","Semantic","More than one of the above","None of the above"],"answer":1},
+{"q":"Which automata accepts regular language?","options":["PDA","FA","TM","More than one of the above","None of the above"],"answer":1},
+{"q":"Which grammar generates programming languages?","options":["Regular","Context-free","Context-sensitive","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem is semi-decidable?","options":["Halting","Sorting","Searching","More than one of the above","None of the above"],"answer":0},
+{"q":"Which automaton has infinite tape?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which memory uses virtual addresses?","options":["Cache","RAM","Virtual memory","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OS supports multitasking?","options":["Batch","Single user","Modern OS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which file system allocates contiguous blocks?","options":["FAT","NTFS","Ext4","More than one of the above","None of the above"],"answer":0},
+{"q":"Which interrupt has highest priority?","options":["I/O","Timer","Power failure","More than one of the above","None of the above"],"answer":2},
+{"q":"Which scheduling is used in real-time OS?","options":["FCFS","Priority","Round Robin","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which protocol is connectionless?","options":["TCP","UDP","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which layer adds MAC address?","options":["Network","Data link","Physical","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device works as repeater and filter?","options":["Hub","Bridge","Router","More than one of the above","None of the above"],"answer":1},
+{"q":"Which attack floods network traffic?","options":["Phishing","Spoofing","DoS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol uses sliding window?","options":["UDP","TCP","HTTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which C++ concept supports multiple forms of function?","options":["Inheritance","Encapsulation","Polymorphism","More than one of the above","None of the above"],"answer":2},
+{"q":"Which keyword is used to inherit class?","options":["extends","inherits","public","More than one of the above","None of the above"],"answer":2},
+{"q":"Which pointer cannot be dereferenced?","options":["Void","Null","Dangling","More than one of the above","None of the above"],"answer":1},
+{"q":"Which storage class has global scope?","options":["auto","register","extern","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator performs bitwise AND?","options":["&&","&","|","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which SDLC model uses risk analysis?","options":["Waterfall","Agile","Spiral","More than one of the above","None of the above"],"answer":2},
+{"q":"Which testing validates user requirements?","options":["Unit","System","Acceptance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which CASE tool supports design phase?","options":["Upper CASE","Lower CASE","Integrated CASE","More than one of the above","None of the above"],"answer":0},
+{"q":"Which metric measures software size?","options":["Cyclomatic","LOC","Defect density","More than one of the above","None of the above"],"answer":1},
+{"q":"Which document is prepared in requirement phase?","options":["SRS","DDS","Test plan","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which parsing uses bottom-up approach?","options":["Recursive descent","LL","LR","More than one of the above","None of the above"],"answer":2},
+{"q":"Which language is accepted by PDA?","options":["Regular","Context-free","Recursive","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem has no algorithmic solution?","options":["Sorting","Searching","Halting","More than one of the above","None of the above"],"answer":2},
+{"q":"Which grammar is most powerful?","options":["Type-3","Type-2","Type-0","More than one of the above","None of the above"],"answer":2},
+{"q":"Which machine simulates all others?","options":["FA","PDA","Turing machine","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS uses priority inheritance?","options":["Batch","Real-time","Distributed","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory fault occurs when page not in memory?","options":["Segmentation fault","Page fault","Deadlock","More than one of the above","None of the above"],"answer":1},
+{"q":"Which technique avoids deadlock?","options":["Detection","Prevention","Recovery","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OS structure is fastest?","options":["Monolithic","Layered","Microkernel","More than one of the above","None of the above"],"answer":0},
+{"q":"Which system call terminates process?","options":["exit","kill","wait","More than one of the above","None of the above"],"answer":0}
+],
+"FLT_06":[
+{"q":"Which compiler phase generates tokens?","options":["Syntax analysis","Lexical analysis","Semantic analysis","Code optimization","None of the above"],"answer":1},
+{"q":"Which parsing technique is bottom-up?","options":["LL(1)","Recursive descent","LR parsing","More than one of the above","None of the above"],"answer":2},
+{"q":"Which grammar cannot be parsed by LL(1) parser?","options":["Left factored","Ambiguous","Right recursive","More than one of the above","None of the above"],"answer":1},
+{"q":"Which optimization removes unreachable code?","options":["Loop unrolling","Dead code elimination","Constant propagation","More than one of the above","None of the above"],"answer":1},
+{"q":"Which compiler phase performs type checking?","options":["Lexical","Syntax","Semantic","Optimization","None of the above"],"answer":2},
+{"q":"Which automaton accepts context-free languages?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":1},
+{"q":"Which lemma is used to prove non-regular language?","options":["Rice theorem","Pumping lemma","Church thesis","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem is decidable?","options":["Halting problem","DFA membership","Post correspondence","More than one of the above","None of the above"],"answer":1},
+{"q":"Which machine has infinite tape?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which language class is closed under union and concatenation?","options":["Regular","Context-free","Recursive","More than one of the above","None of the above"],"answer":0},
+{"q":"Which scheduling algorithm is deadline based?","options":["FCFS","SJF","EDF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which page replacement algorithm requires future knowledge?","options":["FIFO","LRU","Optimal","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory allocation causes internal fragmentation?","options":["Paging","Segmentation","Swapping","More than one of the above","None of the above"],"answer":0},
+{"q":"Which system call changes file permission?","options":["chmod()","open()","read()","More than one of the above","None of the above"],"answer":0},
+{"q":"Which kernel design minimizes kernel size?","options":["Monolithic","Layered","Microkernel","More than one of the above","None of the above"],"answer":2},
+{"q":"Which DB recovery technique uses WAL?","options":["Shadow paging","Log-based recovery","Checkpoint only","More than one of the above","None of the above"],"answer":1},
+{"q":"Which index is best for equality search?","options":["B+ tree","Hash index","Bitmap index","More than one of the above","None of the above"],"answer":1},
+{"q":"Which anomaly occurs due to concurrent updates?","options":["Dirty read","Lost update","Phantom read","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL clause filters grouped rows?","options":["WHERE","HAVING","GROUP BY","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form is stricter than 3NF?","options":["2NF","BCNF","4NF","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which data structure is used in Dijkstra algorithm?","options":["Queue","Stack","Priority Queue","More than one of the above","None of the above"],"answer":2},
+{"q":"Which traversal uses recursion?","options":["BFS","DFS","Level order","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is unstable?","options":["Merge sort","Insertion sort","Quick sort","More than one of the above","None of the above"],"answer":2},
+{"q":"Which tree supports multi-key nodes?","options":["BST","AVL","B-tree","More than one of the above","None of the above"],"answer":2},
+{"q":"Which hashing avoids primary clustering?","options":["Linear probing","Quadratic probing","Chaining","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol provides secure remote login?","options":["TELNET","FTP","SSH","More than one of the above","None of the above"],"answer":2},
+{"q":"Which attack targets availability?","options":["Phishing","DoS","Spoofing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol resolves domain names?","options":["ARP","DNS","ICMP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device filters packets?","options":["Hub","Switch","Firewall","More than one of the above","None of the above"],"answer":2},
+{"q":"Which IPv6 feature removes need of NAT?","options":["Broadcast","Anycast","Large address space","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OOP principle increases security?","options":["Inheritance","Encapsulation","Polymorphism","More than one of the above","None of the above"],"answer":1},
+{"q":"Which binding occurs at runtime?","options":["Static","Early","Dynamic","More than one of the above","None of the above"],"answer":2},
+{"q":"Which keyword prevents modification?","options":["volatile","const","static","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator is overloaded for output stream?","options":["<<",">>","=","More than one of the above","None of the above"],"answer":0},
+{"q":"Which pointer refers to freed memory?","options":["Null","Dangling","Void","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SDLC phase estimates cost?","options":["Design","Planning","Testing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which testing checks old functionality after change?","options":["Unit","System","Regression","More than one of the above","None of the above"],"answer":2},
+{"q":"Which UML diagram shows workflow?","options":["Class","Activity","Sequence","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures reliability?","options":["MTTF","LOC","Cyclomatic","More than one of the above","None of the above"],"answer":0},
+{"q":"Which CASE tool supports coding phase?","options":["Upper CASE","Lower CASE","Integrated CASE","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which automaton accepts regular language?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":0},
+{"q":"Which problem has no algorithmic solution?","options":["Sorting","Searching","Halting","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command ends transaction?","options":["END","COMMIT","SAVE","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling favors short jobs?","options":["FCFS","SJF","RR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol is stateless?","options":["TCP","HTTP","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OS supports hard real-time constraints?","options":["Batch OS","General OS","RTOS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory fault is recoverable?","options":["Segmentation fault","Page fault","Deadlock","More than one of the above","None of the above"],"answer":1},
+{"q":"Which deadlock prevention breaks circular wait?","options":["Resource ordering","Preemption","Detection","More than one of the above","None of the above"],"answer":0},
+{"q":"Which file system supports journaling?","options":["FAT","NTFS","EXT4","More than one of the above","None of the above"],"answer":3},
+{"q":"Which kernel is used in Linux?","options":["Monolithic","Microkernel","Hybrid","More than one of the above","None of the above"],"answer":0},
+{"q":"Which DB index is best for low-cardinality attributes?","options":["B+ tree","Hash index","Bitmap index","More than one of the above","None of the above"],"answer":2},
+{"q":"Which join avoids NULL values?","options":["Outer join","Natural join","Left join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which isolation level prevents phantom read?","options":["Read committed","Repeatable read","Serializable","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol provides secure file transfer?","options":["FTP","SFTP","TFTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which layer ensures end-to-end delivery?","options":["Network","Transport","Session","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OOP principle hides complexity?","options":["Encapsulation","Abstraction","Inheritance","More than one of the above","None of the above"],"answer":1},
+{"q":"Which storage class preserves value between calls?","options":["auto","extern","static","More than one of the above","None of the above"],"answer":2},
+{"q":"Which pointer arithmetic is invalid?","options":["ptr+1","ptr-1","ptr*2","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SDLC model supports rapid change?","options":["Waterfall","V-model","Agile","More than one of the above","None of the above"],"answer":2},
+{"q":"Which testing uses internal logic?","options":["Black box","White box","Acceptance","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which automaton has read-write head and infinite tape?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which language is recursively enumerable but not recursive?","options":["Regular","Context-free","RE languages","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory uses associative mapping?","options":["Cache","RAM","Secondary memory","More than one of the above","None of the above"],"answer":0},
+{"q":"Which SQL command revokes privileges?","options":["DENY","REVOKE","DROP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which cloud model provides development platform?","options":["IaaS","PaaS","SaaS","More than one of the above","None of the above"],"answer":1},
+{"q":"Which attack secretly alters communication?","options":["Sniffing","Man-in-the-middle","DoS","More than one of the above","None of the above"],"answer":1},
+{"q":"Which encryption uses same key for encrypt and decrypt?","options":["RSA","AES","ECC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which learning technique uses reward and penalty?","options":["Supervised","Unsupervised","Reinforcement","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OS is used in missile systems?","options":["Batch OS","General OS","RTOS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which topology is easiest to install?","options":["Bus","Ring","Mesh","More than one of the above","None of the above"],"answer":0}
+,
+{"q":"Which DBMS component manages buffer cache?","options":["Query processor","Buffer manager","Transaction manager","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm is preemptive by nature?","options":["FCFS","Non-preemptive SJF","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which memory technique maps logical pages to physical frames?","options":["Segmentation","Paging","Swapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL constraint prevents NULL values?","options":["UNIQUE","CHECK","NOT NULL","More than one of the above","None of the above"],"answer":2},
+{"q":"Which tree traversal is used to evaluate expression tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol is used for network management?","options":["FTP","SNMP","SMTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing mode uses register content as operand?","options":["Immediate","Register","Direct","More than one of the above","None of the above"],"answer":1},
+{"q":"Which C keyword makes variable visible across files?","options":["auto","static","extern","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SDLC phase performs risk analysis?","options":["Design","Implementation","Planning","More than one of the above","None of the above"],"answer":3},
+{"q":"Which automaton recognizes regular expressions?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":0}
+],
+
+
+
+"FLT_07":[
+{"q":"Which Boolean function output depends only on present inputs?","options":["Sequential","Combinational","Both","More than one of the above","None of the above"],"answer":1},
+{"q":"Which flip-flop is free from race condition?","options":["SR","JK","D","More than one of the above","None of the above"],"answer":2},
+{"q":"Which adder adds three input bits?","options":["Half adder","Full adder","Comparator","More than one of the above","None of the above"],"answer":1},
+{"q":"Which code detects and corrects single-bit error?","options":["Gray","ASCII","Hamming","More than one of the above","None of the above"],"answer":2},
+{"q":"Which K-map is used for 4 variables?","options":["4 cells","8 cells","16 cells","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which CPU register holds operands temporarily?","options":["PC","Accumulator","IR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction executes without accessing memory?","options":["Immediate","Indirect","Direct","More than one of the above","None of the above"],"answer":0},
+{"q":"Which memory is volatile?","options":["ROM","Cache","Hard disk","More than one of the above","None of the above"],"answer":1},
+{"q":"Which architecture uses single memory for data and instructions?","options":["Harvard","RISC","Von Neumann","More than one of the above","None of the above"],"answer":2},
+{"q":"Which CPU cycle decodes instruction?","options":["Fetch","Decode","Execute","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OS supports time slicing?","options":["Batch","Time sharing","Single user","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling algorithm uses time quantum?","options":["FCFS","Priority","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which deadlock condition can be removed by preemption?","options":["Hold and wait","Mutual exclusion","No preemption","Circular wait","None of the above"],"answer":2},
+{"q":"Which memory uses page table?","options":["Segmentation","Paging","Cache","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call waits for child process?","options":["fork","exec","wait","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which DB key can reference primary key?","options":["Candidate","Foreign","Alternate","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form removes partial dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command removes all rows?","options":["DELETE","TRUNCATE","DROP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which transaction property ensures isolation?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":2},
+{"q":"Which index maintains sorted order?","options":["Hash","B-tree","Bitmap","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which data structure supports recursion?","options":["Queue","Stack","Array","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm is greedy?","options":["Merge sort","Huffman","Binary search","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting has O(n log n) worst case?","options":["Bubble","Quick","Merge","More than one of the above","None of the above"],"answer":2},
+{"q":"Which graph traversal uses queue?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":1},
+{"q":"Which hashing method stores data in linked list?","options":["Linear probing","Quadratic probing","Chaining","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which protocol is connection oriented?","options":["UDP","IP","TCP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OSI layer does routing?","options":["Transport","Network","Session","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device separates broadcast domain?","options":["Hub","Switch","Router","More than one of the above","None of the above"],"answer":2},
+{"q":"Which port is used by HTTPS?","options":["80","21","443","More than one of the above","None of the above"],"answer":2},
+{"q":"Which topology has no central node?","options":["Star","Bus","Mesh","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP feature supports runtime polymorphism?","options":["Templates","Virtual function","Overloading","More than one of the above","None of the above"],"answer":1},
+{"q":"Which keyword prevents inheritance?","options":["static","final","private","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator allocates memory dynamically?","options":["malloc","calloc","new","More than one of the above","None of the above"],"answer":2},
+{"q":"Which pointer has no valid address?","options":["Dangling","Null","Void","More than one of the above","None of the above"],"answer":1},
+{"q":"Which loop executes at least once?","options":["for","while","do-while","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which SDLC model is risk driven?","options":["Waterfall","Agile","Spiral","More than one of the above","None of the above"],"answer":2},
+{"q":"Which testing is done first?","options":["Unit","Integration","System","More than one of the above","None of the above"],"answer":0},
+{"q":"Which diagram shows object interaction?","options":["Class","Sequence","Use case","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric counts executable lines?","options":["Function point","LOC","Cyclomatic","More than one of the above","None of the above"],"answer":1},
+{"q":"Which maintenance improves performance?","options":["Corrective","Adaptive","Perfective","More than one of the above","None of the above"],"answer":2}
+,
+{"q":"Which compiler phase removes comments?","options":["Lexical","Syntax","Semantic","More than one of the above","None of the above"],"answer":0},
+{"q":"Which parsing is top-down?","options":["LR","SLR","Recursive descent","More than one of the above","None of the above"],"answer":2},
+{"q":"Which grammar is Type-2?","options":["Regular","Context-free","Context-sensitive","More than one of the above","None of the above"],"answer":1},
+{"q":"Which automaton uses stack?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem is undecidable?","options":["Sorting","Searching","Halting","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS supports multiprocessing?","options":["Batch","Single user","Modern OS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which page replacement avoids Belady anomaly?","options":["FIFO","LRU","Optimal","More than one of the above","None of the above"],"answer":1},
+{"q":"Which file allocation avoids fragmentation?","options":["Contiguous","Linked","Indexed","More than one of the above","None of the above"],"answer":2},
+{"q":"Which interrupt has highest priority?","options":["I/O","Timer","Power failure","More than one of the above","None of the above"],"answer":2},
+{"q":"Which system call terminates process?","options":["kill","exit","wait","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes multivalued dependency?","options":["3NF","BCNF","4NF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command changes table structure?","options":["INSERT","UPDATE","ALTER","More than one of the above","None of the above"],"answer":2},
+{"q":"Which relational operation selects columns?","options":["Selection","Projection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which join produces Cartesian product?","options":["Inner","Natural","Cross","More than one of the above","None of the above"],"answer":2},
+{"q":"Which constraint enforces referential integrity?","options":["PRIMARY KEY","UNIQUE","FOREIGN KEY","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which traversal deletes tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which algorithm finds MST?","options":["Dijkstra","Prim","Bellman-Ford","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting is not comparison based?","options":["Quick","Merge","Radix","More than one of the above","None of the above"],"answer":2},
+{"q":"Which structure stores priority elements?","options":["Queue","Stack","Heap","More than one of the above","None of the above"],"answer":2},
+{"q":"Which traversal uses recursion?","options":["BFS","DFS","Both","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which protocol reports network errors?","options":["ARP","ICMP","TCP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OSI layer adds MAC address?","options":["Physical","Data link","Network","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device filters traffic by rules?","options":["Hub","Router","Firewall","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol uses sliding window?","options":["UDP","TCP","HTTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing uniquely identifies process?","options":["IP","MAC","Port","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OOP principle supports reuse?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constructor has no parameters?","options":["Copy","Default","Parameterized","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator accesses structure via pointer?","options":[".","*","->","More than one of the above","None of the above"],"answer":2},
+{"q":"Which storage class has global scope?","options":["auto","register","extern","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator performs bitwise AND?","options":["&&","&","|","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which testing validates user needs?","options":["Unit","System","Acceptance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which document is prepared first?","options":["SRS","Design","Test plan","More than one of the above","None of the above"],"answer":0},
+{"q":"Which CASE tool supports requirement phase?","options":["Upper CASE","Lower CASE","Integrated CASE","More than one of the above","None of the above"],"answer":0},
+{"q":"Which metric measures defect rate?","options":["LOC","Cyclomatic","Defect density","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SDLC phase deploys software?","options":["Testing","Maintenance","Implementation","More than one of the above","None of the above"],"answer":2}
+,
+{"q":"Which memory is non-volatile?","options":["RAM","Cache","ROM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which scheduling algorithm is used in time-sharing systems?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command saves transaction permanently?","options":["SAVEPOINT","ROLLBACK","COMMIT","More than one of the above","None of the above"],"answer":2},
+{"q":"Which graph traversal gives shortest path in unweighted graph?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OOP concept reduces redundancy?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":1}
+],
+
+
+
+
+"FLT_08":[
+{"q":"Which number system is used internally by computers?","options":["Decimal","Binary","Octal","Hexadecimal","None of the above"],"answer":1},
+{"q":"Which gate outputs HIGH when inputs are different?","options":["AND","OR","XOR","More than one of the above","None of the above"],"answer":2},
+{"q":"Which flip-flop is also known as delay flip-flop?","options":["SR","JK","D","More than one of the above","None of the above"],"answer":2},
+{"q":"Which adder has carry input?","options":["Half adder","Full adder","Parallel adder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which K-map grouping is invalid?","options":["1","2","4","3","None of the above"],"answer":3},
+
+{"q":"Which register stores memory address?","options":["PC","MAR","IR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory is fastest?","options":["RAM","Cache","Hard disk","More than one of the above","None of the above"],"answer":1},
+{"q":"Which architecture uses pipeline efficiently?","options":["CISC","RISC","Von Neumann","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction cycle fetches instruction?","options":["Decode","Execute","Fetch","More than one of the above","None of the above"],"answer":2},
+{"q":"Which addressing mode needs no memory access?","options":["Direct","Indirect","Immediate","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS executes jobs sequentially?","options":["Batch OS","Time-sharing OS","RTOS","More than one of the above","None of the above"],"answer":0},
+{"q":"Which scheduling algorithm is non-preemptive?","options":["Round Robin","FCFS","Priority (preemptive)","More than one of the above","None of the above"],"answer":1},
+{"q":"Which condition is necessary for deadlock?","options":["Mutual exclusion","Preemption","Aging","More than one of the above","None of the above"],"answer":0},
+{"q":"Which memory uses frames and pages?","options":["Segmentation","Paging","Cache","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call creates child process?","options":["wait","exec","fork","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which key uniquely identifies record?","options":["Foreign","Candidate","Primary","More than one of the above","None of the above"],"answer":2},
+{"q":"Which normal form removes transitive dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command removes table completely?","options":["DELETE","TRUNCATE","DROP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transaction property ensures durability?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":3},
+{"q":"Which index uses tree structure?","options":["Hash","B-tree","Bitmap","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which data structure uses FIFO?","options":["Stack","Queue","Tree","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm uses divide and conquer?","options":["Insertion sort","Merge sort","Selection sort","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal gives sorted output in BST?","options":["Preorder","Inorder","Postorder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which hashing technique avoids secondary clustering?","options":["Linear probing","Quadratic probing","Chaining","More than one of the above","None of the above"],"answer":1},
+{"q":"Which graph algorithm finds shortest path?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which protocol is connectionless?","options":["TCP","UDP","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OSI layer handles framing?","options":["Physical","Data link","Network","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device works at network layer?","options":["Hub","Switch","Router","More than one of the above","None of the above"],"answer":2},
+{"q":"Which port is used by SMTP?","options":["21","25","80","More than one of the above","None of the above"],"answer":1},
+{"q":"Which topology uses central device?","options":["Bus","Ring","Star","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OOP concept supports reuse?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which binding occurs at compile time?","options":["Dynamic","Late","Static","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator allocates dynamic memory in C++?","options":["malloc","calloc","new","More than one of the above","None of the above"],"answer":2},
+{"q":"Which pointer causes runtime error when used?","options":["Null","Dangling","Void","More than one of the above","None of the above"],"answer":1},
+{"q":"Which loop is entry controlled?","options":["do-while","while","Both","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which SDLC phase defines requirements?","options":["Design","Planning","Requirement analysis","More than one of the above","None of the above"],"answer":2},
+{"q":"Which testing checks individual module?","options":["Unit","Integration","System","More than one of the above","None of the above"],"answer":0},
+{"q":"Which UML diagram shows user interaction?","options":["Class","Use case","Sequence","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures code complexity?","options":["LOC","Cyclomatic","MTTF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which maintenance fixes bugs?","options":["Adaptive","Perfective","Corrective","More than one of the above","None of the above"],"answer":2}
+,
+{"q":"Which compiler phase checks syntax?","options":["Lexical","Syntax","Semantic","More than one of the above","None of the above"],"answer":1},
+{"q":"Which grammar is accepted by PDA?","options":["Regular","Context-free","Context-sensitive","More than one of the above","None of the above"],"answer":1},
+{"q":"Which automaton has infinite tape?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which problem is undecidable?","options":["Sorting","Searching","Halting","More than one of the above","None of the above"],"answer":2},
+{"q":"Which language class is most powerful?","options":["Type-3","Type-2","Type-0","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS supports multiprocessing?","options":["Batch","Single user","Modern OS","More than one of the above","None of the above"],"answer":2},
+{"q":"Which page replacement avoids Belady anomaly?","options":["FIFO","LRU","Optimal","More than one of the above","None of the above"],"answer":1},
+{"q":"Which file allocation avoids external fragmentation?","options":["Contiguous","Linked","Indexed","More than one of the above","None of the above"],"answer":2},
+{"q":"Which interrupt is highest priority?","options":["I/O","Timer","Power failure","More than one of the above","None of the above"],"answer":2},
+{"q":"Which system call terminates process?","options":["wait","exit","fork","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes multivalued dependency?","options":["2NF","3NF","4NF","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command modifies table structure?","options":["INSERT","UPDATE","ALTER","More than one of the above","None of the above"],"answer":2},
+{"q":"Which relational operation selects rows?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which join gives Cartesian product?","options":["Inner","Natural","Cross","More than one of the above","None of the above"],"answer":2},
+{"q":"Which constraint ensures referential integrity?","options":["PRIMARY KEY","UNIQUE","FOREIGN KEY","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which traversal deletes binary tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which algorithm finds MST?","options":["Dijkstra","Prim","Bellman-Ford","More than one of the above","None of the above"],"answer":1},
+{"q":"Which sorting is stable?","options":["Quick","Heap","Merge","More than one of the above","None of the above"],"answer":2},
+{"q":"Which data structure implements priority queue?","options":["Queue","Stack","Heap","More than one of the above","None of the above"],"answer":2},
+{"q":"Which traversal uses recursion internally?","options":["BFS","DFS","Both","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which protocol reports network errors?","options":["ARP","ICMP","TCP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OSI layer performs encryption?","options":["Session","Presentation","Transport","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device breaks collision domain?","options":["Hub","Repeater","Switch","More than one of the above","None of the above"],"answer":2},
+{"q":"Which protocol uses port 443?","options":["HTTP","HTTPS","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing identifies process uniquely?","options":["MAC","IP","Port","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OOP concept binds data and methods?","options":["Inheritance","Encapsulation","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constructor copies object?","options":["Default","Copy","Destructor","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator accesses member via pointer?","options":[".","*","->","More than one of the above","None of the above"],"answer":2},
+{"q":"Which storage class has global lifetime?","options":["auto","register","extern","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator performs bitwise OR?","options":["||","|","&","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which testing is done by user?","options":["Unit","System","Acceptance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which document defines requirements?","options":["DDS","SRS","Test plan","More than one of the above","None of the above"],"answer":1},
+{"q":"Which CASE tool supports analysis?","options":["Upper CASE","Lower CASE","Integrated CASE","More than one of the above","None of the above"],"answer":0},
+{"q":"Which metric measures defect rate?","options":["LOC","Cyclomatic","Defect density","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SDLC phase releases product?","options":["Design","Testing","Deployment","More than one of the above","None of the above"],"answer":2}
+,
+{"q":"Which memory hierarchy level has maximum speed?","options":["Cache","RAM","Secondary storage","More than one of the above","None of the above"],"answer":0},
+{"q":"Which OS scheduling algorithm may cause starvation?","options":["FCFS","Round Robin","Priority","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command undoes a transaction?","options":["COMMIT","SAVEPOINT","ROLLBACK","More than one of the above","None of the above"],"answer":2},
+{"q":"Which tree traversal gives prefix expression?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OOP concept helps in data hiding?","options":["Inheritance","Encapsulation","Polymorphism","More than one of the above","None of the above"],"answer":1}
+],
+
+
+
+
+"FLT_09":[
+{"q":"Which logic gate gives output 1 when inputs are unequal?","options":["AND","OR","XOR","More than one of the above","None of the above"],"answer":2},
+{"q":"Which flip-flop stores only one bit of data?","options":["Latch","Flip-flop","Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which code is self-complementing?","options":["BCD","Gray","Excess-3","More than one of the above","None of the above"],"answer":2},
+{"q":"Which Boolean law states A + A = A?","options":["Identity","Idempotent","Complement","More than one of the above","None of the above"],"answer":1},
+{"q":"How many cells are there in 3-variable K-map?","options":["4","6","8","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which CPU unit performs logical operations?","options":["Control Unit","ALU","Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which register stores next instruction address?","options":["IR","PC","MAR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory is read-only?","options":["RAM","Cache","ROM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which architecture uses separate memory for data and instruction?","options":["Von Neumann","Harvard","CISC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction cycle executes instruction?","options":["Fetch","Decode","Execute","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS supports multi-user environment?","options":["Batch","Time-sharing","Single user","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling uses fixed time slice?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which deadlock condition ensures exclusive access?","options":["Hold and wait","Mutual exclusion","Circular wait","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory management uses logical segmentation?","options":["Paging","Segmentation","Swapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call loads new program?","options":["fork","exec","wait","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which key can reference another table?","options":["Primary","Foreign","Candidate","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form removes partial dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command deletes specific rows?","options":["DROP","TRUNCATE","DELETE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transaction property ensures atomicity?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":0},
+{"q":"Which index is balanced tree based?","options":["Hash","B+ Tree","Bitmap","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which data structure follows LIFO?","options":["Queue","Stack","Deque","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm uses divide and conquer strategy?","options":["Bubble sort","Merge sort","Selection sort","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal gives postfix expression?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which hashing method uses probing?","options":["Chaining","Open addressing","Bucket hashing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which graph algorithm finds shortest path in weighted graph?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which protocol provides reliable transmission?","options":["UDP","IP","TCP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OSI layer handles routing?","options":["Transport","Network","Session","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device connects different networks?","options":["Hub","Switch","Router","More than one of the above","None of the above"],"answer":2},
+{"q":"Which port is used by FTP data?","options":["20","21","23","More than one of the above","None of the above"],"answer":0},
+{"q":"Which topology has single point of failure?","options":["Bus","Star","Mesh","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP feature allows code reuse?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which polymorphism occurs at compile time?","options":["Dynamic","Runtime","Static","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator frees memory in C++?","options":["delete","free","remove","More than one of the above","None of the above"],"answer":0},
+{"q":"Which pointer has no valid memory location?","options":["Dangling","Null","Wild","More than one of the above","None of the above"],"answer":1},
+{"q":"Which loop checks condition before execution?","options":["for","while","do-while","More than one of the above","None of the above"],"answer":3},
+
+{"q":"Which SDLC phase includes feasibility study?","options":["Planning","Design","Testing","More than one of the above","None of the above"],"answer":0},
+{"q":"Which testing checks module integration?","options":["Unit","Integration","System","More than one of the above","None of the above"],"answer":1},
+{"q":"Which UML diagram shows dynamic behavior?","options":["Class","Sequence","Use case","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures software size?","options":["LOC","Cyclomatic","MTTF","More than one of the above","None of the above"],"answer":0},
+{"q":"Which maintenance adapts software to environment?","options":["Corrective","Adaptive","Perfective","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which compiler phase generates syntax tree?","options":["Lexical","Syntax","Semantic","More than one of the above","None of the above"],"answer":1},
+{"q":"Which grammar is Type-3?","options":["Regular","Context-free","Context-sensitive","More than one of the above","None of the above"],"answer":0},
+{"q":"Which automaton uses stack memory?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem has no solution algorithm?","options":["Sorting","Searching","Halting","More than one of the above","None of the above"],"answer":2},
+{"q":"Which language class is accepted by TM?","options":["Regular","CFL","Recursive enumerable","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS supports virtual memory?","options":["Batch","Modern OS","Single user","More than one of the above","None of the above"],"answer":1},
+{"q":"Which page replacement suffers Belady anomaly?","options":["FIFO","LRU","Optimal","More than one of the above","None of the above"],"answer":0},
+{"q":"Which file allocation gives fast access?","options":["Contiguous","Linked","Indexed","More than one of the above","None of the above"],"answer":2},
+{"q":"Which interrupt stops system immediately?","options":["I/O","Timer","Power failure","More than one of the above","None of the above"],"answer":2},
+{"q":"Which system call suspends process?","options":["wait","sleep","exit","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes transitive dependency?","options":["2NF","3NF","BCNF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command adds column?","options":["INSERT","UPDATE","ALTER","More than one of the above","None of the above"],"answer":2},
+{"q":"Which relational operator selects tuples?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which join includes unmatched rows?","options":["Inner","Outer","Natural","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constraint avoids duplicate values?","options":["NOT NULL","CHECK","UNIQUE","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which traversal is used to copy tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm is greedy?","options":["Prim","Merge","DFS","More than one of the above","None of the above"],"answer":0},
+{"q":"Which sorting has worst O(n²)?","options":["Merge","Quick","Heap","More than one of the above","None of the above"],"answer":1},
+{"q":"Which structure supports priority scheduling?","options":["Queue","Heap","Stack","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal uses stack internally?","options":["BFS","DFS","Both","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which protocol is used for email sending?","options":["POP3","IMAP","SMTP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OSI layer handles compression?","options":["Session","Presentation","Application","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device works as repeater and filter?","options":["Hub","Bridge","Router","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol uses port 53?","options":["HTTP","DNS","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing identifies network uniquely?","options":["MAC","IP","Port","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP concept allows multiple forms?","options":["Encapsulation","Polymorphism","Inheritance","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constructor is called automatically?","options":["Copy","Default","Parameterized","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator is overloaded for input stream?","options":["<<",">>","=","More than one of the above","None of the above"],"answer":1},
+{"q":"Which storage class has file scope?","options":["auto","static","extern","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator performs bitwise XOR?","options":["^","|","&","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which testing ensures software meets requirement?","options":["Unit","System","Acceptance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which document is prepared during design phase?","options":["SRS","DDS","Test plan","More than one of the above","None of the above"],"answer":1},
+{"q":"Which CASE tool supports maintenance?","options":["Upper","Lower","Integrated","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures failure frequency?","options":["MTTF","MTBF","Defect density","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SDLC phase performs bug fixing?","options":["Design","Testing","Maintenance","More than one of the above","None of the above"],"answer":2}
+,
+{"q":"Which memory hierarchy level has maximum speed?","options":["Cache","RAM","Secondary storage","More than one of the above","None of the above"],"answer":0},
+{"q":"Which OS scheduling algorithm may cause starvation?","options":["FCFS","Round Robin","Priority","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL command undoes a transaction?","options":["COMMIT","SAVEPOINT","ROLLBACK","More than one of the above","None of the above"],"answer":2},
+{"q":"Which tree traversal gives prefix expression?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which OOP concept helps in data hiding?","options":["Inheritance","Encapsulation","Polymorphism","More than one of the above","None of the above"],"answer":1}
+],
+
+
+
+
+
+"FLT_09":[
+{"q":"Which logic gate gives output 1 when inputs are unequal?","options":["AND","OR","XOR","More than one of the above","None of the above"],"answer":2},
+{"q":"Which flip-flop stores only one bit of data?","options":["Latch","Flip-flop","Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which code is self-complementing?","options":["BCD","Gray","Excess-3","More than one of the above","None of the above"],"answer":2},
+{"q":"Which Boolean law states A + A = A?","options":["Identity","Idempotent","Complement","More than one of the above","None of the above"],"answer":1},
+{"q":"How many cells are there in 3-variable K-map?","options":["4","6","8","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which CPU unit performs logical operations?","options":["Control Unit","ALU","Register","More than one of the above","None of the above"],"answer":1},
+{"q":"Which register stores next instruction address?","options":["IR","PC","MAR","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory is read-only?","options":["RAM","Cache","ROM","More than one of the above","None of the above"],"answer":2},
+{"q":"Which architecture uses separate memory for data and instruction?","options":["Von Neumann","Harvard","CISC","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction cycle executes instruction?","options":["Fetch","Decode","Execute","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS supports multi-user environment?","options":["Batch","Time-sharing","Single user","More than one of the above","None of the above"],"answer":1},
+{"q":"Which scheduling uses fixed time slice?","options":["FCFS","SJF","Round Robin","More than one of the above","None of the above"],"answer":2},
+{"q":"Which deadlock condition ensures exclusive access?","options":["Hold and wait","Mutual exclusion","Circular wait","More than one of the above","None of the above"],"answer":1},
+{"q":"Which memory management uses logical segmentation?","options":["Paging","Segmentation","Swapping","More than one of the above","None of the above"],"answer":1},
+{"q":"Which system call loads new program?","options":["fork","exec","wait","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which key can reference another table?","options":["Primary","Foreign","Candidate","More than one of the above","None of the above"],"answer":1},
+{"q":"Which normal form removes partial dependency?","options":["1NF","2NF","3NF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command deletes specific rows?","options":["DROP","TRUNCATE","DELETE","More than one of the above","None of the above"],"answer":2},
+{"q":"Which transaction property ensures atomicity?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":0},
+{"q":"Which index is balanced tree based?","options":["Hash","B+ Tree","Bitmap","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which data structure follows LIFO?","options":["Queue","Stack","Deque","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm uses divide and conquer strategy?","options":["Bubble sort","Merge sort","Selection sort","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal gives postfix expression?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which hashing method uses probing?","options":["Chaining","Open addressing","Bucket hashing","More than one of the above","None of the above"],"answer":1},
+{"q":"Which graph algorithm finds shortest path in weighted graph?","options":["DFS","BFS","Dijkstra","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which protocol provides reliable transmission?","options":["UDP","IP","TCP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OSI layer handles routing?","options":["Transport","Network","Session","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device connects different networks?","options":["Hub","Switch","Router","More than one of the above","None of the above"],"answer":2},
+{"q":"Which port is used by FTP data?","options":["20","21","23","More than one of the above","None of the above"],"answer":0},
+{"q":"Which topology has single point of failure?","options":["Bus","Star","Mesh","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP feature allows code reuse?","options":["Encapsulation","Inheritance","Abstraction","More than one of the above","None of the above"],"answer":1},
+{"q":"Which polymorphism occurs at compile time?","options":["Dynamic","Runtime","Static","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator frees memory in C++?","options":["delete","free","remove","More than one of the above","None of the above"],"answer":0},
+{"q":"Which pointer has no valid memory location?","options":["Dangling","Null","Wild","More than one of the above","None of the above"],"answer":1},
+{"q":"Which loop checks condition before execution?","options":["for","while","do-while","More than one of the above","None of the above"],"answer":3},
+
+{"q":"Which SDLC phase includes feasibility study?","options":["Planning","Design","Testing","More than one of the above","None of the above"],"answer":0},
+{"q":"Which testing checks module integration?","options":["Unit","Integration","System","More than one of the above","None of the above"],"answer":1},
+{"q":"Which UML diagram shows dynamic behavior?","options":["Class","Sequence","Use case","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures software size?","options":["LOC","Cyclomatic","MTTF","More than one of the above","None of the above"],"answer":0},
+{"q":"Which maintenance adapts software to environment?","options":["Corrective","Adaptive","Perfective","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which compiler phase generates syntax tree?","options":["Lexical","Syntax","Semantic","More than one of the above","None of the above"],"answer":1},
+{"q":"Which grammar is Type-3?","options":["Regular","Context-free","Context-sensitive","More than one of the above","None of the above"],"answer":0},
+{"q":"Which automaton uses stack memory?","options":["FA","PDA","TM","More than one of the above","None of the above"],"answer":1},
+{"q":"Which problem has no solution algorithm?","options":["Sorting","Searching","Halting","More than one of the above","None of the above"],"answer":2},
+{"q":"Which language class is accepted by TM?","options":["Regular","CFL","Recursive enumerable","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which OS supports virtual memory?","options":["Batch","Modern OS","Single user","More than one of the above","None of the above"],"answer":1},
+{"q":"Which page replacement suffers Belady anomaly?","options":["FIFO","LRU","Optimal","More than one of the above","None of the above"],"answer":0},
+{"q":"Which file allocation gives fast access?","options":["Contiguous","Linked","Indexed","More than one of the above","None of the above"],"answer":2},
+{"q":"Which interrupt stops system immediately?","options":["I/O","Timer","Power failure","More than one of the above","None of the above"],"answer":2},
+{"q":"Which system call suspends process?","options":["wait","sleep","exit","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which normal form removes transitive dependency?","options":["2NF","3NF","BCNF","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SQL command adds column?","options":["INSERT","UPDATE","ALTER","More than one of the above","None of the above"],"answer":2},
+{"q":"Which relational operator selects tuples?","options":["Projection","Selection","Join","More than one of the above","None of the above"],"answer":1},
+{"q":"Which join includes unmatched rows?","options":["Inner","Outer","Natural","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constraint avoids duplicate values?","options":["NOT NULL","CHECK","UNIQUE","More than one of the above","None of the above"],"answer":2},
+
+{"q":"Which traversal is used to copy tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":1},
+{"q":"Which algorithm is greedy?","options":["Prim","Merge","DFS","More than one of the above","None of the above"],"answer":0},
+{"q":"Which sorting has worst O(n²)?","options":["Merge","Quick","Heap","More than one of the above","None of the above"],"answer":1},
+{"q":"Which structure supports priority scheduling?","options":["Queue","Heap","Stack","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal uses stack internally?","options":["BFS","DFS","Both","More than one of the above","None of the above"],"answer":1}
+,
+{"q":"Which protocol is used for email sending?","options":["POP3","IMAP","SMTP","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OSI layer handles compression?","options":["Session","Presentation","Application","More than one of the above","None of the above"],"answer":1},
+{"q":"Which device works as repeater and filter?","options":["Hub","Bridge","Router","More than one of the above","None of the above"],"answer":1},
+{"q":"Which protocol uses port 53?","options":["HTTP","DNS","FTP","More than one of the above","None of the above"],"answer":1},
+{"q":"Which addressing identifies network uniquely?","options":["MAC","IP","Port","More than one of the above","None of the above"],"answer":1},
+
+{"q":"Which OOP concept allows multiple forms?","options":["Encapsulation","Polymorphism","Inheritance","More than one of the above","None of the above"],"answer":1},
+{"q":"Which constructor is called automatically?","options":["Copy","Default","Parameterized","More than one of the above","None of the above"],"answer":1},
+{"q":"Which operator is overloaded for input stream?","options":["<<",">>","=","More than one of the above","None of the above"],"answer":1},
+{"q":"Which storage class has file scope?","options":["auto","static","extern","More than one of the above","None of the above"],"answer":2},
+{"q":"Which operator performs bitwise XOR?","options":["^","|","&","More than one of the above","None of the above"],"answer":0},
+
+{"q":"Which testing ensures software meets requirement?","options":["Unit","System","Acceptance","More than one of the above","None of the above"],"answer":2},
+{"q":"Which document is prepared during design phase?","options":["SRS","DDS","Test plan","More than one of the above","None of the above"],"answer":1},
+{"q":"Which CASE tool supports maintenance?","options":["Upper","Lower","Integrated","More than one of the above","None of the above"],"answer":1},
+{"q":"Which metric measures failure frequency?","options":["MTTF","MTBF","Defect density","More than one of the above","None of the above"],"answer":1},
+{"q":"Which SDLC phase performs bug fixing?","options":["Design","Testing","Maintenance","More than one of the above","None of the above"],"answer":2}
+,
+{"q":"Which memory is fastest in memory hierarchy?","options":["Cache","RAM","Secondary storage","More than one of the above","None of the above"],"answer":0},
+{"q":"Which deadlock handling method checks system periodically?","options":["Prevention","Avoidance","Detection","More than one of the above","None of the above"],"answer":2},
+{"q":"Which SQL clause is used with aggregate functions to filter groups?","options":["WHERE","HAVING","GROUP BY","More than one of the above","None of the above"],"answer":1},
+{"q":"Which traversal evaluates postfix expression tree?","options":["Inorder","Preorder","Postorder","More than one of the above","None of the above"],"answer":2},
+{"q":"Which OOP feature supports method overriding?","options":["Encapsulation","Inheritance","Dynamic binding","More than one of the above","None of the above"],"answer":3}
+],
+
+
+
+"FLT_10":[
+{"q":"Which number system has base 8?","options":["Binary","Octal","Decimal","Hexadecimal","None of the above"],"answer":1},
+{"q":"Which gate produces output LOW only when both inputs are HIGH?","options":["AND","OR","NAND","XOR","None of the above"],"answer":2},
+{"q":"Which flip-flop is most suitable for registers?","options":["SR","JK","D","T","None of the above"],"answer":2},
+{"q":"Which combinational circuit compares two binary numbers?","options":["Adder","Comparator","Encoder","Multiplexer","None of the above"],"answer":1},
+{"q":"Which Boolean theorem helps in dual expression formation?","options":["De Morgan","Duality","Idempotent","Distributive","None of the above"],"answer":1},
+
+{"q":"Which CPU register holds intermediate arithmetic results?","options":["PC","IR","Accumulator","MAR","None of the above"],"answer":2},
+{"q":"Which memory is non-volatile?","options":["Cache","RAM","ROM","Register","None of the above"],"answer":2},
+{"q":"Which architecture supports parallel instruction execution?","options":["SISD","SIMD","MISD","More than one of the above","None of the above"],"answer":1},
+{"q":"Which instruction format has maximum flexibility?","options":["Zero address","One address","Two address","Three address","None of the above"],"answer":3},
+{"q":"Which pipeline stage performs arithmetic operation?","options":["Fetch","Decode","Execute","Write back","None of the above"],"answer":2},
+
+{"q":"Which OS is designed for immediate response?","options":["Batch","Time sharing","Real-time","Distributed","None of the above"],"answer":2},
+{"q":"Which scheduling algorithm may cause starvation?","options":["FCFS","Round Robin","Priority","Multilevel queue","None of the above"],"answer":2},
+{"q":"Which memory management uses variable-size partitions?","options":["Paging","Segmentation","Virtual memory","Swapping","None of the above"],"answer":1},
+{"q":"Which deadlock condition cannot be removed?","options":["Hold and wait","Circular wait","Mutual exclusion","No preemption","None of the above"],"answer":2},
+{"q":"Which system call creates a process duplicate?","options":["exec","fork","wait","exit","None of the above"],"answer":1},
+
+{"q":"Which key uniquely identifies a tuple?","options":["Candidate","Primary","Alternate","Foreign","None of the above"],"answer":1},
+{"q":"Which normal form eliminates redundancy due to transitive dependency?","options":["2NF","3NF","BCNF","4NF","None of the above"],"answer":1},
+{"q":"Which SQL command removes database object permanently?","options":["DELETE","TRUNCATE","DROP","ALTER","None of the above"],"answer":2},
+{"q":"Which ACID property ensures permanence of transaction?","options":["Atomicity","Consistency","Isolation","Durability","None of the above"],"answer":3},
+{"q":"Which index structure is height balanced?","options":["B-tree","Hash index","Bitmap index","Sequential index","None of the above"],"answer":0}
+,
+{"q":"Which data structure supports both insertion and deletion at both ends?","options":["Queue","Deque","Stack","Heap","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is stable?","options":["Quick","Heap","Merge","Selection","None of the above"],"answer":2},
+{"q":"Which traversal gives sorted order in BST?","options":["Preorder","Inorder","Postorder","Level order","None of the above"],"answer":1},
+{"q":"Which hashing technique resolves collision using linked list?","options":["Linear probing","Quadratic probing","Chaining","Double hashing","None of the above"],"answer":2},
+{"q":"Which algorithm finds shortest path in unweighted graph?","options":["DFS","BFS","Dijkstra","Bellman-Ford","None of the above"],"answer":1},
+
+{"q":"Which protocol is used for secure file transfer?","options":["FTP","SFTP","TFTP","SMTP","None of the above"],"answer":1},
+{"q":"Which OSI layer provides end-to-end communication?","options":["Network","Transport","Session","Application","None of the above"],"answer":1},
+{"q":"Which device works at both layer 2 and 3?","options":["Switch","Router","Layer-3 switch","Hub","None of the above"],"answer":2},
+{"q":"Which port is used by DNS?","options":["21","25","53","80","None of the above"],"answer":2},
+{"q":"Which topology requires maximum cabling?","options":["Bus","Ring","Star","Mesh","None of the above"],"answer":3},
+
+{"q":"Which OOP principle hides internal details?","options":["Inheritance","Encapsulation","Abstraction","Polymorphism","None of the above"],"answer":2},
+{"q":"Which polymorphism is resolved at compile time?","options":["Dynamic","Runtime","Static","Late","None of the above"],"answer":2},
+{"q":"Which operator deallocates memory in C++?","options":["free","delete","remove","clear","None of the above"],"answer":1},
+{"q":"Which pointer points to nowhere?","options":["Dangling","Void","Null","Wild","None of the above"],"answer":2},
+{"q":"Which loop is exit-controlled?","options":["for","while","do-while","foreach","None of the above"],"answer":2},
+
+{"q":"Which SDLC model supports incremental delivery?","options":["Waterfall","Agile","V-model","Spiral","None of the above"],"answer":1},
+{"q":"Which testing is performed by end users?","options":["Unit","System","Acceptance","Integration","None of the above"],"answer":2},
+{"q":"Which UML diagram represents static structure?","options":["Sequence","Activity","Class","Use case","None of the above"],"answer":2},
+{"q":"Which metric measures control flow complexity?","options":["LOC","Cyclomatic complexity","MTBF","Defect density","None of the above"],"answer":1},
+{"q":"Which maintenance improves performance?","options":["Corrective","Adaptive","Perfective","Preventive","None of the above"],"answer":2}
+,
+{"q":"Which compiler phase checks semantic correctness?","options":["Lexical","Syntax","Semantic","Optimization","None of the above"],"answer":2},
+{"q":"Which grammar generates programming languages?","options":["Regular","Context-free","Context-sensitive","Unrestricted","None of the above"],"answer":1},
+{"q":"Which automaton recognizes regular languages?","options":["FA","PDA","TM","LBA","None of the above"],"answer":0},
+{"q":"Which problem is semi-decidable?","options":["Sorting","Searching","Halting","Shortest path","None of the above"],"answer":2},
+{"q":"Which Chomsky type is most powerful?","options":["Type-3","Type-2","Type-1","Type-0","None of the above"],"answer":3},
+
+{"q":"Which OS supports virtual memory?","options":["Batch","Modern","Single user","Embedded","None of the above"],"answer":1},
+{"q":"Which page replacement algorithm uses reference bit?","options":["FIFO","LRU","Second chance","Optimal","None of the above"],"answer":2},
+{"q":"Which file allocation supports direct access efficiently?","options":["Linked","Contiguous","Indexed","Chained","None of the above"],"answer":2},
+{"q":"Which interrupt occurs periodically?","options":["I/O","Timer","Power","Software","None of the above"],"answer":1},
+{"q":"Which system call pauses process for fixed time?","options":["wait","sleep","kill","exit","None of the above"],"answer":1},
+
+{"q":"Which normal form removes multivalued dependency?","options":["2NF","3NF","BCNF","4NF","None of the above"],"answer":3},
+{"q":"Which SQL command renames a table?","options":["ALTER","UPDATE","RENAME","DROP","None of the above"],"answer":2},
+{"q":"Which relational operator selects columns?","options":["Selection","Projection","Join","Division","None of the above"],"answer":1},
+{"q":"Which join returns all matching and non-matching rows?","options":["Inner","Natural","Outer","Cross","None of the above"],"answer":2},
+{"q":"Which constraint enforces domain integrity?","options":["PRIMARY KEY","FOREIGN KEY","CHECK","UNIQUE","None of the above"],"answer":2},
+
+{"q":"Which traversal is used to delete binary tree?","options":["Inorder","Preorder","Postorder","Level order","None of the above"],"answer":2},
+{"q":"Which algorithm is used for minimum spanning tree?","options":["Dijkstra","Prim","Bellman-Ford","Floyd-Warshall","None of the above"],"answer":1},
+{"q":"Which sorting algorithm is in-place?","options":["Merge","Quick","Radix","Bucket","None of the above"],"answer":1},
+{"q":"Which data structure is used for priority scheduling?","options":["Queue","Stack","Heap","Array","None of the above"],"answer":2},
+{"q":"Which traversal uses queue internally?","options":["DFS","BFS","Inorder","Postorder","None of the above"],"answer":1}
+,
+{"q":"Which protocol is used to receive emails?","options":["SMTP","POP3","HTTP","SNMP","None of the above"],"answer":1},
+{"q":"Which OSI layer handles encryption and compression?","options":["Session","Presentation","Application","Transport","None of the above"],"answer":1},
+{"q":"Which device reduces collision domain?","options":["Hub","Repeater","Switch","Gateway","None of the above"],"answer":2},
+{"q":"Which protocol uses port 110?","options":["POP3","SMTP","IMAP","FTP","None of the above"],"answer":0},
+{"q":"Which addressing identifies host uniquely on internet?","options":["MAC","IP","Port","Socket","None of the above"],"answer":1},
+
+{"q":"Which OOP feature allows same interface different behavior?","options":["Encapsulation","Inheritance","Polymorphism","Abstraction","None of the above"],"answer":2},
+{"q":"Which constructor initializes object automatically?","options":["Copy","Default","Parameterized","Move","None of the above"],"answer":1},
+{"q":"Which operator is overloaded for input stream in C++?","options":["<<",">>","=","[]","None of the above"],"answer":1},
+{"q":"Which storage class gives global visibility across files?","options":["auto","static","extern","register","None of the above"],"answer":2},
+{"q":"Which operator performs bitwise NOT?","options":["!","~","^","|","None of the above"],"answer":1},
+
+{"q":"Which testing ensures software meets specification?","options":["Unit","System","Acceptance","Regression","None of the above"],"answer":1},
+{"q":"Which document is prepared during requirement phase?","options":["SRS","DDS","Test plan","User manual","None of the above"],"answer":0},
+{"q":"Which CASE tool supports coding and testing both?","options":["Upper","Lower","Integrated","Standalone","None of the above"],"answer":2},
+{"q":"Which metric measures average time between failures?","options":["MTTF","MTBF","LOC","Cyclomatic","None of the above"],"answer":1},
+{"q":"Which SDLC phase performs enhancement after delivery?","options":["Design","Testing","Maintenance","Deployment","None of the above"],"answer":2}
+,
+{"q":"Which memory is shared between CPU cores in multicore processors?","options":["Register","L1 Cache","L2/L3 Cache","Main memory","None of the above"],"answer":2},
+{"q":"Which deadlock handling technique avoids unsafe states?","options":["Detection","Recovery","Avoidance","Preemption","None of the above"],"answer":2},
+{"q":"Which SQL command is used to create a view?","options":["CREATE VIEW","MAKE VIEW","ALTER VIEW","DEFINE VIEW","None of the above"],"answer":0},
+{"q":"Which tree traversal is used to evaluate expression tree?","options":["Inorder","Preorder","Postorder","Level order","None of the above"],"answer":2},
+{"q":"Which OOP principle ensures loose coupling?","options":["Inheritance","Encapsulation","Abstraction","Polymorphism","None of the above"],"answer":2}
+]
+
+
+
+
+
+
+
+
+
+  
+
+
+}
